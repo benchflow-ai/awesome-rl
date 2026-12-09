@@ -1,0 +1,966 @@
+{
+  "version": 1,
+  "last_run": "2026-12-09T00:00:00Z",
+  "_note": "Cursor per source, not the dedup authority: README.md is. A missing or stale cursor means a safe re-scan of the last 14 days.",
+  "sources": {
+    "interconnects": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "dwarkesh": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "epoch-gradient-updates": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "toby-ord": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "beren": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "karpathy-blog": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "jason-wei": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "mechanize": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "karpathy-x": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "rlhf-book-commits": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "trl-paper-index": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "trl-grpo-config": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "verl-core-algos": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openrlhf-releases": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "qwen-blog": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "bytedance-seed": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "thinking-machines": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cameron-wolfe": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "lilian-weng": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "hf-blog": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "hf-daily-papers": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-policy-optimization": {
+      "group": "authors",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "rlhfbook-commits": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-rlvr-query": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "s2-citing-yue": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "deepseek-github": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "ai2-blog": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "open-instruct-releases": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "nvidia-adlr": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "thinking-machines-blog": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cmu-kumar-setlur": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "rlhf-book": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "reward-bench": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-rewards": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "deep-learning-focus": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "scale-labs": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "math-verify": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "hkust-nlp": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "skywork-hf": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "hud-resources": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "nvidia-tech-blog": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-rl-compute-scaling": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cursor-blog": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "xai-news": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "lab-tech-reports-on-arxiv": {
+      "group": "arxiv",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-agentic-rl": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "tongyi-deepresearch-blog": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "tongyi-deepresearch-repo": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "moonshot-github-io": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "minimax-hf": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "bytedance-seed-blog": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "verl-agent": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "ragen": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openpipe-art": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "mirothinker": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "survey-citations": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cursor-research": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cognition-blog": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "together-blog": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "rllm-releases": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "swe-smith-commits": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "swe-rebench": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-cs-se-rl-agents": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-fair-codegen": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "anthropic-alignment": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "anthropic-research": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openai-news": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "metr": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "deepmind-safety": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "alignment-forum": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "redwood": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "prime-intellect": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "qwen": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-reward-hacking": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "truthful-ai": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "rlhfbook": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "epoch": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "semianalysis": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "pavlovslist": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "raschka": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openenv": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "harbor": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cs285": {
+      "group": "labs",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "primeintellect-blog": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "verifiers-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openenv-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "nemo-gym-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "harbor-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "tbench-news": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "reasoning-gym-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "tau2-bench-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "textarena-releases": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openreward-pypi": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "leehanchung-blog": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "mechanize-blog": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-rl-environments": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-environment-synthesis": {
+      "group": "environments",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "vllm-blog": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "lmsys-blog": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "yingru-li-blog": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "prime-intellect-blog": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "fireworks-training-docs": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "openai-deprecations": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-verl": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-trl": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-slime": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-miles": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-skyrl": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-prime-rl": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-nemo-rl": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-areal": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-tinker-cookbook": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-openrlhf": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-molt": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-rllm": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-agent-lightning": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-ms-swift": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-rlinf": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "gh-art": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-async-rl": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "arxiv-mismatch": {
+      "group": "frameworks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "stanford-online": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "ai-engineer": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "rail-berkeley": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "nathan-lambert": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "hugging-face": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "berkeley-rdi": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "sasha-rush": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cs336": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cs224r": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "neurips-icml-tutorials": {
+      "group": "talks",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "dwarkesh-podcast": {
+      "group": "podcasts",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "latent-space": {
+      "group": "podcasts",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "cognitive-revolution": {
+      "group": "podcasts",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "training-data-sequoia": {
+      "group": "podcasts",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "mad-podcast": {
+      "group": "podcasts",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    },
+    "talkrl": {
+      "group": "podcasts",
+      "cursor_date": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "seen_urls": [],
+      "misses": 0
+    }
+  }
+}
