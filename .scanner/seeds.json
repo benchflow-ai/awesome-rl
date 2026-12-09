@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "_note": "Human-editable source registry for the daily RL Scan. One line adds a source. feed_url = RSS/Atom (cheapest, dated); index_url = HTML fallback. Groups map to the scan subagents.",
+  "groups": {
+    "authors": [
+      {
+        "id": "interconnects",
+        "feed_url": "https://www.interconnects.ai/feed",
+        "index_url": "https://www.interconnects.ai/archive",
+        "why": "Nathan Lambert: RLVR, post-training recipes, open RL models; several posts a month."
+      },
+      {
+        "id": "dwarkesh",
+        "feed_url": "https://www.dwarkesh.com/feed",
+        "index_url": "https://www.dwarkesh.com/",
+        "why": "Dwarkesh Patel's essays on RL efficiency, continual learning and RLVR limits (four RL essays in 2026), plus podcast transcripts for the talks section."
+      },
+      {
+        "id": "epoch-gradient-updates",
+        "feed_url": "https://epochai.substack.com/feed",
+        "index_url": "https://epoch.ai/gradient-updates",
+        "why": "Epoch AI's compute accounting for reasoning and RL training, and replies in the RL-scaling debate."
+      },
+      {
+        "id": "toby-ord",
+        "feed_url": "https://www.tobyord.com/writing?format=rss",
+        "index_url": "https://www.tobyord.com/writing",
+        "why": "Quantitative essays on RL vs inference scaling and agent costs."
+      },
+      {
+        "id": "beren",
+        "feed_url": "https://www.beren.io/feed.xml",
+        "index_url": "https://www.beren.io/",
+        "why": "Beren Millidge's technical essays on why LLM RL works (SNR, bias-variance, mid-training)."
+      },
+      {
+        "id": "karpathy-blog",
+        "feed_url": "https://karpathy.bearblog.dev/feed/",
+        "index_url": "https://karpathy.bearblog.dev/blog/",
+        "why": "Karpathy's essays (Animals vs Ghosts, Verifiability, year reviews) that frame RL for practitioners."
+      },
+      {
+        "id": "jason-wei",
+        "feed_url": "https://www.jasonwei.net/blog?format=rss",
+        "index_url": "https://www.jasonwei.net/blog",
+        "why": "Jason Wei's essays (verifier's rule); low volume, mostly non-technical in 2026."
+      },
+      {
+        "id": "mechanize",
+        "feed_url": "",
+        "index_url": "https://www.mechanize.work/blog/",
+        "why": "Mechanize essays on RL environments and automation; no feed, index page only; no new essays since Nov 2025."
+      },
+      {
+        "id": "karpathy-x",
+        "feed_url": "",
+        "index_url": "https://x.com/karpathy",
+        "why": "Karpathy's threads are where his RL positions appear first (fetch via fxtwitter)."
+      },
+      {
+        "id": "rlhf-book-commits",
+        "feed_url": "https://github.com/natolambert/rlhf-book/commits/main.atom",
+        "index_url": "https://rlhfbook.com/c/06-policy-gradients",
+        "why": "The policy-gradient chapter is revised as new algorithms (GSPO, CISPO, TIS) gain adoption."
+      },
+      {
+        "id": "trl-paper-index",
+        "feed_url": "https://github.com/huggingface/trl/commits/main/docs/source/paper_index.md.atom",
+        "index_url": "https://huggingface.co/docs/trl/main/en/paper_index",
+        "why": "A paper is added here when TRL implements it: a direct adoption signal for new objectives."
+      },
+      {
+        "id": "trl-grpo-config",
+        "feed_url": "https://github.com/huggingface/trl/commits/main/trl/trainer/grpo_config.py.atom",
+        "index_url": "https://huggingface.co/docs/trl/main/en/grpo_trainer",
+        "why": "New loss_type options and default changes in TRL's GRPO trainer."
+      },
+      {
+        "id": "verl-core-algos",
+        "feed_url": "https://github.com/verl-project/verl/commits/main/verl/trainer/ppo/core_algos.py.atom",
+        "index_url": "https://github.com/verl-project/verl",
+        "why": "New advantage estimators and policy losses registered in verl, the most used open RL trainer."
+      },
+      {
+        "id": "openrlhf-releases",
+        "feed_url": "https://github.com/OpenRLHF/OpenRLHF/releases.atom",
+        "index_url": "https://github.com/OpenRLHF/OpenRLHF",
+        "why": "REINFORCE++ authors; release notes list which algorithms and corrections (TIS) are added."
+      },
+      {
+        "id": "qwen-blog",
+        "feed_url": "https://qwenlm.github.io/blog/index.xml",
+        "index_url": "https://qwen.ai/research",
+        "why": "Qwen team published GSPO, SAPO, the forking-token paper and the stabilization formulation."
+      },
+      {
+        "id": "bytedance-seed",
+        "feed_url": "",
+        "index_url": "https://seed.bytedance.com/en/blog",
+        "why": "DAPO and VAPO came from ByteDance Seed; no RSS feed found, scan the index."
+      },
+      {
+        "id": "thinking-machines",
+        "feed_url": "",
+        "index_url": "https://thinkingmachines.ai/blog/",
+        "why": "On-policy distillation and LLM numerics posts; no feed found, scan the index."
+      },
+      {
+        "id": "cameron-wolfe",
+        "feed_url": "https://cameronrwolfe.substack.com/feed",
+        "index_url": "https://cameronrwolfe.substack.com/",
+        "why": "Long explainers with pseudocode on PPO, GRPO and successors."
+      },
+      {
+        "id": "lilian-weng",
+        "feed_url": "https://lilianweng.github.io/index.xml",
+        "index_url": "https://lilianweng.github.io/",
+        "why": "Occasional canonical explainers (policy gradients, reward hacking)."
+      },
+      {
+        "id": "hf-blog",
+        "feed_url": "https://huggingface.co/blog/feed.xml",
+        "index_url": "https://huggingface.co/blog",
+        "why": "TRL implementation write-ups and community algorithm posts."
+      },
+      {
+        "id": "hf-daily-papers",
+        "feed_url": "",
+        "index_url": "https://huggingface.co/papers",
+        "why": "Upvoted daily arXiv papers; new GRPO variants surface here first."
+      },
+      {
+        "id": "arxiv-policy-optimization",
+        "feed_url": "http://export.arxiv.org/api/query?search_query=abs:%22policy%20optimization%22%20AND%20cat:cs.LG&sortBy=submittedDate&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.LG/recent",
+        "why": "Raw stream of new policy-optimization objectives; filter by adoption in verl/TRL before listing."
+      }
+    ],
+    "arxiv": [
+      {
+        "id": "rlhfbook-commits",
+        "feed_url": "https://github.com/natolambert/rlhf-book/commits/main.atom",
+        "index_url": "https://rlhfbook.com/c/07-reasoning",
+        "why": "The reasoning chapter's common-practices list is updated as new reports land; chapter numbers have moved before (14 to 7)."
+      },
+      {
+        "id": "arxiv-rlvr-query",
+        "feed_url": "http://export.arxiv.org/api/query?search_query=abs:%22verifiable%20rewards%22&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.LG/new",
+        "why": "New RLVR papers; filter by traction before listing."
+      },
+      {
+        "id": "s2-citing-yue",
+        "feed_url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2504.13837/citations?fields=title,publicationDate,citationCount,externalIds&limit=100",
+        "index_url": "https://arxiv.org/abs/2504.13837",
+        "why": "Every new paper on the sharpen-vs-extend debate cites Yue et al.; sort by citation count to find the ones with traction."
+      },
+      {
+        "id": "deepseek-github",
+        "feed_url": "https://github.com/deepseek-ai.atom",
+        "index_url": "https://github.com/deepseek-ai",
+        "why": "DeepSeek's reports (R1, V3.2, V4) set the recipe each release; repos appear with the report."
+      },
+      {
+        "id": "ai2-blog",
+        "feed_url": "https://allenai.org/rss.xml",
+        "index_url": "https://allenai.org/blog",
+        "why": "Olmo and Tülu releases: the fully open RL recipes and RL-Zero testbeds."
+      },
+      {
+        "id": "open-instruct-releases",
+        "feed_url": "https://github.com/allenai/open-instruct/releases.atom",
+        "index_url": "https://github.com/allenai/open-instruct",
+        "why": "OlmoRL code and recipe changes."
+      },
+      {
+        "id": "nvidia-adlr",
+        "feed_url": "",
+        "index_url": "https://research.nvidia.com/labs/adlr/",
+        "why": "AceReason, Nemotron-Cascade and ProRL come from NVIDIA research groups that release data and recipes."
+      },
+      {
+        "id": "thinking-machines-blog",
+        "feed_url": "",
+        "index_url": "https://thinkingmachines.ai/blog/",
+        "why": "On-policy distillation and RL posts that shape where RL sits in post-training (no RSS found)."
+      },
+      {
+        "id": "cmu-kumar-setlur",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=au:Aviral_Kumar&sortBy=submittedDate&sortOrder=descending&max_results=20",
+        "index_url": "https://arxiv.org/abs/2601.18779",
+        "why": "CMU group behind e3 and POPE on exploration and hard problems in RL for reasoning."
+      },
+      {
+        "id": "rlhf-book",
+        "feed_url": "https://github.com/natolambert/rlhf-book/commits/main.atom",
+        "index_url": "https://rlhfbook.com/c/05-reward-models",
+        "why": "The reward-model chapter is still being revised."
+      },
+      {
+        "id": "reward-bench",
+        "feed_url": "https://github.com/allenai/reward-bench/commits/main.atom",
+        "index_url": "https://huggingface.co/collections/allenai/reward-bench-2-683d2612a4b3e38a3e53bb51",
+        "why": "RewardBench 2 code and leaderboard; new RM releases show up here."
+      },
+      {
+        "id": "arxiv-rewards",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=ti:%22reward%20model%22+OR+ti:verifier+OR+ti:rubric&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.CL/recent",
+        "why": "Title search for reward model, verifier and rubric papers."
+      },
+      {
+        "id": "deep-learning-focus",
+        "feed_url": "https://cameronrwolfe.substack.com/feed",
+        "index_url": "https://cameronrwolfe.substack.com",
+        "why": "Cameron Wolfe's long explainers (rubric rewards, reward models)."
+      },
+      {
+        "id": "scale-labs",
+        "feed_url": "",
+        "index_url": "https://labs.scale.com/papers",
+        "why": "Scale AI's rubric-reward line (RaR, OnlineRubrics, Agentic Rubrics)."
+      },
+      {
+        "id": "math-verify",
+        "feed_url": "https://github.com/huggingface/Math-Verify/commits/main.atom",
+        "index_url": "https://github.com/huggingface/Math-Verify",
+        "why": "Partner library; the default math reward checker."
+      },
+      {
+        "id": "hkust-nlp",
+        "feed_url": "",
+        "index_url": "https://github.com/hkust-nlp",
+        "why": "Junxian He's group: verifier robustness, SimpleRL."
+      },
+      {
+        "id": "skywork-hf",
+        "feed_url": "",
+        "index_url": "https://huggingface.co/Skywork",
+        "why": "Most-downloaded open Bradley-Terry RMs."
+      },
+      {
+        "id": "hud-resources",
+        "feed_url": "",
+        "index_url": "https://www.hud.ai/resources",
+        "why": "Practitioner reward-design guides for agent environments (rate-limits bots; check by hand)."
+      },
+      {
+        "id": "nvidia-tech-blog",
+        "feed_url": "https://developer.nvidia.com/blog/feed/",
+        "index_url": "https://developer.nvidia.com/blog/",
+        "why": "ProRL, BroRL and Nemotron RL scaling posts appear here before or alongside the papers."
+      },
+      {
+        "id": "arxiv-rl-compute-scaling",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=abs:%22RL%20compute%22%20AND%20abs:scaling&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.LG/recent",
+        "why": "Catches new scaling-law and compute-allocation papers (ScaleRL, IsoCompute, MiMo-V2.6 all match)."
+      },
+      {
+        "id": "cursor-blog",
+        "feed_url": "",
+        "index_url": "https://cursor.com/blog",
+        "why": "Composer reports state RL compute relative to pre-training; no working RSS found (rss.xml returns HTML)."
+      },
+      {
+        "id": "xai-news",
+        "feed_url": "",
+        "index_url": "https://x.ai/news",
+        "why": "Grok launch posts carry RL-compute claims; x.ai now redirects to spacexsi.com and blocks plain fetches (403)."
+      },
+      {
+        "id": "lab-tech-reports-on-arxiv",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=ti:%22technical%20report%22%20AND%20abs:%22reinforcement%20learning%22&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://huggingface.co/papers",
+        "why": "DeepSeek, Xiaomi MiMo, Reflection, Prime Intellect and Kimi disclose RL budgets in technical reports."
+      }
+    ],
+    "labs": [
+      {
+        "id": "arxiv-agentic-rl",
+        "feed_url": "http://export.arxiv.org/api/query?search_query=all:%22agentic%20reinforcement%20learning%22&sortBy=submittedDate&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.LG/recent",
+        "why": "New agentic-RL papers; filter by citations after a few months before adding."
+      },
+      {
+        "id": "tongyi-deepresearch-blog",
+        "feed_url": "https://tongyi-agent.github.io/index.xml",
+        "index_url": "https://tongyi-agent.github.io/blog/",
+        "why": "Tongyi Lab's search and deep-research agent posts with RL detail."
+      },
+      {
+        "id": "tongyi-deepresearch-repo",
+        "feed_url": "https://github.com/Alibaba-NLP/DeepResearch/commits/main.atom",
+        "index_url": "https://github.com/Alibaba-NLP/DeepResearch",
+        "why": "Code and paper drops for the WebAgent family."
+      },
+      {
+        "id": "moonshot-github-io",
+        "feed_url": "",
+        "index_url": "https://moonshotai.github.io/",
+        "why": "Moonshot posts its agent write-ups (Kimi-Researcher, K2 Thinking) here before papers."
+      },
+      {
+        "id": "minimax-hf",
+        "feed_url": "",
+        "index_url": "https://huggingface.co/MiniMax-AI",
+        "why": "MiniMax's technical blog posts on agent RL (Forge, M2 series) live as Hugging Face community articles."
+      },
+      {
+        "id": "bytedance-seed-blog",
+        "feed_url": "",
+        "index_url": "https://seed.bytedance.com/en/blog",
+        "why": "UI-TARS and other GUI/agent RL reports."
+      },
+      {
+        "id": "verl-agent",
+        "feed_url": "https://github.com/langfengQ/verl-agent/commits/master.atom",
+        "index_url": "https://github.com/langfengQ/verl-agent",
+        "why": "Home of GiGPO and follow-up credit-assignment recipes."
+      },
+      {
+        "id": "ragen",
+        "feed_url": "https://github.com/mll-lab-nu/RAGEN/commits/main.atom",
+        "index_url": "https://github.com/mll-lab-nu/RAGEN",
+        "why": "Active multi-turn agent RL codebase; new findings land in its README first."
+      },
+      {
+        "id": "openpipe-art",
+        "feed_url": "https://github.com/OpenPipe/ART/releases.atom",
+        "index_url": "https://github.com/OpenPipe/ART",
+        "why": "Practitioner agent-RL examples with training curves."
+      },
+      {
+        "id": "mirothinker",
+        "feed_url": "https://github.com/MiroMindAI/MiroThinker/releases.atom",
+        "index_url": "https://github.com/MiroMindAI/MiroThinker",
+        "why": "Open research-agent releases trained with RL."
+      },
+      {
+        "id": "survey-citations",
+        "feed_url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2509.02547/citations?fields=title,citationCount,publicationDate&limit=100",
+        "index_url": "https://arxiv.org/abs/2509.02547",
+        "why": "Forward citations of the agentic-RL survey: a cheap way to catch new agentic-RL work as it gains traction."
+      },
+      {
+        "id": "cursor-research",
+        "feed_url": "",
+        "index_url": "https://cursor.com/blog",
+        "why": "Composer RL reports (technical report, real-time RL, autoinstall). No RSS; scrape the research-tagged posts."
+      },
+      {
+        "id": "cognition-blog",
+        "feed_url": "",
+        "index_url": "https://cognition.com/blog",
+        "why": "SWE-1.x, SWE-grep and Kevin posts with RL recipe and infrastructure detail. No RSS found."
+      },
+      {
+        "id": "together-blog",
+        "feed_url": "https://www.together.ai/blog/rss.xml",
+        "index_url": "https://www.together.ai/blog",
+        "why": "Agentica and Together open agent-RL releases (DeepSWE, DeepCoder, coding datasets)."
+      },
+      {
+        "id": "rllm-releases",
+        "feed_url": "https://github.com/rllm-org/rllm/releases.atom",
+        "index_url": "https://github.com/rllm-org/rllm",
+        "why": "Open SWE-agent RL releases from Agentica."
+      },
+      {
+        "id": "swe-smith-commits",
+        "feed_url": "https://github.com/SWE-bench/SWE-smith/commits/main.atom",
+        "index_url": "https://swesmith.com",
+        "why": "Most-used open SWE task generator; new task sets and environments."
+      },
+      {
+        "id": "swe-rebench",
+        "feed_url": "",
+        "index_url": "https://swe-rebench.com",
+        "why": "Fresh decontaminated SWE tasks and leaderboard from Nebius."
+      },
+      {
+        "id": "arxiv-cs-se-rl-agents",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=cat:cs.SE+AND+abs:%22reinforcement+learning%22+AND+abs:agent&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.SE/new",
+        "why": "New SWE-agent RL papers; filter by citations after a few months."
+      },
+      {
+        "id": "arxiv-fair-codegen",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=au:Copet_Jade+OR+au:Wei_Yuxiang&sortBy=submittedDate&sortOrder=descending&max_results=20",
+        "index_url": "https://arxiv.org/search/?query=Copet%2C+Jade&searchtype=author",
+        "why": "Meta FAIR CodeGen line (RLEF, SWE-RL, CWM, Self-play SWE-RL)."
+      },
+      {
+        "id": "anthropic-alignment",
+        "feed_url": "",
+        "index_url": "https://alignment.anthropic.com/",
+        "why": "Anthropic alignment science blog: reward hacking, inoculation prompting, CoT faithfulness, emergent misalignment (no RSS found; scrape index)."
+      },
+      {
+        "id": "anthropic-research",
+        "feed_url": "",
+        "index_url": "https://www.anthropic.com/research",
+        "why": "Paper announcements and system cards with reward-hacking sections."
+      },
+      {
+        "id": "openai-news",
+        "feed_url": "https://openai.com/news/rss.xml",
+        "index_url": "https://openai.com/research/",
+        "why": "CoT monitoring, monitorability and production postmortems (e.g. sycophancy)."
+      },
+      {
+        "id": "metr",
+        "feed_url": "https://metr.org/feed.xml",
+        "index_url": "https://metr.org/blog/",
+        "why": "Third-party reward-hacking observations on frontier models during capability evals."
+      },
+      {
+        "id": "deepmind-safety",
+        "feed_url": "https://deepmindsafetyresearch.medium.com/feed",
+        "index_url": "https://deepmindsafetyresearch.medium.com/",
+        "why": "Specification gaming, reward tampering and myopic-optimisation mitigations from Google DeepMind safety."
+      },
+      {
+        "id": "alignment-forum",
+        "feed_url": "https://www.alignmentforum.org/feed.xml",
+        "index_url": "https://www.alignmentforum.org/",
+        "why": "Where most reward-hacking and inoculation results are first posted by Anthropic, Redwood, Truthful AI and MATS authors."
+      },
+      {
+        "id": "redwood",
+        "feed_url": "https://redwoodresearch.substack.com/feed",
+        "index_url": "https://redwoodresearch.substack.com/",
+        "why": "Monitoring and control work adjacent to reward-hacking detection."
+      },
+      {
+        "id": "prime-intellect",
+        "feed_url": "",
+        "index_url": "https://www.primeintellect.ai/blog",
+        "why": "Small-scale reproducible reward-hacking studies and Sprints (no RSS found)."
+      },
+      {
+        "id": "qwen",
+        "feed_url": "https://qwenlm.github.io/blog/index.xml",
+        "index_url": "https://qwenlm.github.io/blog/",
+        "why": "Industrial reports on verifier design and reward hacking in coding-agent RL."
+      },
+      {
+        "id": "arxiv-reward-hacking",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=abs:%22reward%20hacking%22&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/search/?query=%22reward+hacking%22&searchtype=abstract&order=-announced_date_first",
+        "why": "New papers with 'reward hacking' in the abstract; filter by authors' track record and citations."
+      },
+      {
+        "id": "truthful-ai",
+        "feed_url": "",
+        "index_url": "https://truthful.ai/",
+        "why": "Owain Evans's group: emergent misalignment and School of Reward Hacks."
+      },
+      {
+        "id": "rlhfbook",
+        "feed_url": "https://github.com/natolambert/rlhf-book/commits/main.atom",
+        "index_url": "https://rlhfbook.com/",
+        "why": "The RLHF Book is updated continually; new chapters and course lectures."
+      },
+      {
+        "id": "epoch",
+        "feed_url": "https://epoch.ai/atom.xml",
+        "index_url": "https://epoch.ai/gradient-updates",
+        "why": "Gradient Updates: market and compute analyses with primary data (RL environments FAQ)."
+      },
+      {
+        "id": "semianalysis",
+        "feed_url": "https://newsletter.semianalysis.com/feed",
+        "index_url": "https://newsletter.semianalysis.com/",
+        "why": "RL environment market structure and lab buying patterns."
+      },
+      {
+        "id": "pavlovslist",
+        "feed_url": "",
+        "index_url": "https://pavlovslist.com/",
+        "why": "Directory of RL-environment and data startups; diff it for new vendors."
+      },
+      {
+        "id": "raschka",
+        "feed_url": "https://magazine.sebastianraschka.com/feed",
+        "index_url": "https://magazine.sebastianraschka.com/",
+        "why": "Ahead of AI; code-first explainers of RL for reasoning models and the reasoning-from-scratch book."
+      },
+      {
+        "id": "openenv",
+        "feed_url": "https://github.com/openenv/OpenEnv/releases.atom",
+        "index_url": "https://github.com/openenv/OpenEnv",
+        "why": "OpenEnv releases (partner)."
+      },
+      {
+        "id": "harbor",
+        "feed_url": "https://github.com/harbor-framework/harbor/releases.atom",
+        "index_url": "https://www.harborframework.com/",
+        "why": "Harbor releases (partner)."
+      },
+      {
+        "id": "cs285",
+        "feed_url": "",
+        "index_url": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+        "why": "Course page changes each term (LLM RL lecture and homework)."
+      }
+    ],
+    "environments": [
+      {
+        "id": "primeintellect-blog",
+        "index_url": "https://www.primeintellect.ai/blog",
+        "why": "Environments Hub, verifiers and synthetic-environment posts (General Agent); no RSS, scrape the index."
+      },
+      {
+        "id": "verifiers-releases",
+        "feed_url": "https://github.com/PrimeIntellect-ai/verifiers/releases.atom",
+        "index_url": "https://github.com/PrimeIntellect-ai/verifiers",
+        "why": "Environment-library design changes (v1 taskset/harness split)."
+      },
+      {
+        "id": "openenv-releases",
+        "feed_url": "https://github.com/openenv/OpenEnv/releases.atom",
+        "index_url": "https://github.com/openenv/OpenEnv",
+        "why": "Partner spec; new integrations and environments."
+      },
+      {
+        "id": "nemo-gym-releases",
+        "feed_url": "https://github.com/NVIDIA-NeMo/Gym/releases.atom",
+        "index_url": "https://github.com/NVIDIA-NeMo/Gym",
+        "why": "NVIDIA environment library used for Nemotron and Granite."
+      },
+      {
+        "id": "harbor-releases",
+        "feed_url": "https://github.com/harbor-framework/harbor/releases.atom",
+        "index_url": "https://github.com/harbor-framework/harbor",
+        "why": "Partner; container task format used by most RL stacks."
+      },
+      {
+        "id": "tbench-news",
+        "index_url": "https://www.tbench.ai/news",
+        "why": "Terminal-Bench releases (partner)."
+      },
+      {
+        "id": "reasoning-gym-releases",
+        "feed_url": "https://github.com/open-thought/reasoning-gym/releases.atom",
+        "index_url": "https://github.com/open-thought/reasoning-gym",
+        "why": "Procedural reasoning environments."
+      },
+      {
+        "id": "tau2-bench-releases",
+        "feed_url": "https://github.com/sierra-research/tau2-bench/releases.atom",
+        "index_url": "https://github.com/sierra-research/tau2-bench",
+        "why": "tau-bench versions and gym interface."
+      },
+      {
+        "id": "textarena-releases",
+        "feed_url": "https://github.com/TextArena/TextArena/releases.atom",
+        "index_url": "https://github.com/TextArena/TextArena",
+        "why": "Game environments for multi-agent and self-play RL."
+      },
+      {
+        "id": "openreward-pypi",
+        "feed_url": "https://pypi.org/rss/project/openreward/releases.xml",
+        "index_url": "https://openrewardstandard.io/",
+        "why": "Open Reward Standard and OpenReward platform activity."
+      },
+      {
+        "id": "leehanchung-blog",
+        "feed_url": "https://leehanchung.github.io/feed.xml",
+        "index_url": "https://leehanchung.github.io/",
+        "why": "Practitioner write-ups on environments, evaluation infrastructure and agent runtimes."
+      },
+      {
+        "id": "mechanize-blog",
+        "index_url": "https://www.mechanize.work/blog/",
+        "why": "Essays on RL task economics; no RSS."
+      },
+      {
+        "id": "arxiv-rl-environments",
+        "feed_url": "http://export.arxiv.org/api/query?search_query=abs:%22RL%20environments%22&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/",
+        "why": "New papers on RL environment design and scaling."
+      },
+      {
+        "id": "arxiv-environment-synthesis",
+        "feed_url": "http://export.arxiv.org/api/query?search_query=abs:%22environment%20synthesis%22%20AND%20abs:agent&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/",
+        "why": "Synthetic and procedurally generated agent environments (5d)."
+      }
+    ],
+    "frameworks": [
+      {
+        "id": "vllm-blog",
+        "feed_url": "https://vllm.ai/blog/rss.xml",
+        "index_url": "https://vllm.ai/blog",
+        "why": "Native RL APIs, batch-invariant and bitwise train/inference work, vime and verl-omni announcements."
+      },
+      {
+        "id": "lmsys-blog",
+        "feed_url": "",
+        "index_url": "https://www.lmsys.org/blog",
+        "why": "SGLang, slime and Miles design posts (P2P weight sync, TITO, low-precision RL, day-0 RL support); no RSS found."
+      },
+      {
+        "id": "yingru-li-blog",
+        "feed_url": "https://richardli.xyz/index.xml",
+        "index_url": "https://richardli.xyz/",
+        "why": "Training-inference mismatch theory and fixes (MIS, Trust Region Masking)."
+      },
+      {
+        "id": "prime-intellect-blog",
+        "feed_url": "",
+        "index_url": "https://www.primeintellect.ai/blog",
+        "why": "prime-rl, Lab hosted RL and large-scale agentic RL runs; no RSS found."
+      },
+      {
+        "id": "fireworks-training-docs",
+        "feed_url": "",
+        "index_url": "https://docs.fireworks.ai/fine-tuning/training-api/introduction",
+        "why": "Partner hosted RL: Training API cookbooks and changes."
+      },
+      {
+        "id": "openai-deprecations",
+        "feed_url": "",
+        "index_url": "https://developers.openai.com/api/docs/deprecations",
+        "why": "Status of OpenAI's hosted fine-tuning and RFT."
+      },
+      {
+        "id": "gh-verl",
+        "feed_url": "https://github.com/verl-project/verl/releases.atom",
+        "index_url": "https://github.com/verl-project/verl",
+        "why": "Releases of the most-used open trainer."
+      },
+      {
+        "id": "gh-trl",
+        "feed_url": "https://github.com/huggingface/trl/releases.atom",
+        "index_url": "https://github.com/huggingface/trl",
+        "why": "Partner trainer releases (AsyncGRPO, environments)."
+      },
+      {
+        "id": "gh-slime",
+        "feed_url": "https://github.com/THUDM/slime/releases.atom",
+        "index_url": "https://github.com/THUDM/slime",
+        "why": "GLM's RL stack."
+      },
+      {
+        "id": "gh-miles",
+        "feed_url": "https://github.com/radixark/miles/releases.atom",
+        "index_url": "https://github.com/radixark/miles",
+        "why": "Fastest-moving MoE RL trainer."
+      },
+      {
+        "id": "gh-skyrl",
+        "feed_url": "https://github.com/skyrl-project/SkyRL/releases.atom",
+        "index_url": "https://github.com/skyrl-project/SkyRL",
+        "why": "SkyRL releases and Tinker-API backend."
+      },
+      {
+        "id": "gh-prime-rl",
+        "feed_url": "https://github.com/PrimeIntellect-ai/prime-rl/releases.atom",
+        "index_url": "https://github.com/PrimeIntellect-ai/prime-rl",
+        "why": "prime-rl releases."
+      },
+      {
+        "id": "gh-nemo-rl",
+        "feed_url": "https://github.com/NVIDIA-NeMo/RL/releases.atom",
+        "index_url": "https://github.com/NVIDIA-NeMo/RL",
+        "why": "NeMo RL releases and model recipes."
+      },
+      {
+        "id": "gh-areal",
+        "feed_url": "https://github.com/areal-project/AReaL/releases.atom",
+        "index_url": "https://github.com/areal-project/AReaL",
+        "why": "AReaL releases."
+      },
+      {
+        "id": "gh-tinker-cookbook",
+        "feed_url": "https://github.com/thinking-machines-lab/tinker-cookbook/releases.atom",
+        "index_url": "https://github.com/thinking-machines-lab/tinker-cookbook",
+        "why": "Tinker recipes."
+      },
+      {
+        "id": "gh-openrlhf",
+        "feed_url": "https://github.com/OpenRLHF/OpenRLHF/releases.atom",
+        "index_url": "https://github.com/OpenRLHF/OpenRLHF",
+        "why": "OpenRLHF releases."
+      },
+      {
+        "id": "gh-molt",
+        "feed_url": "https://github.com/NVIDIA-NeMo/labs-molt/releases.atom",
+        "index_url": "https://github.com/NVIDIA-NeMo/labs-molt",
+        "why": "Watch for outside adoption before listing."
+      },
+      {
+        "id": "gh-rllm",
+        "feed_url": "https://github.com/rllm-org/rllm/releases.atom",
+        "index_url": "https://github.com/rllm-org/rllm",
+        "why": "Agent-first RL releases."
+      },
+      {
+        "id": "gh-agent-lightning",
+        "feed_url": "https://github.com/microsoft/agent-lightning/releases.atom",
+        "index_url": "https://github.com/microsoft/agent-lightning",
+        "why": "Harnessed agentic RL releases."
+      },
+      {
+        "id": "gh-ms-swift",
+        "feed_url": "https://github.com/modelscope/ms-swift/releases.atom",
+        "index_url": "https://github.com/modelscope/ms-swift",
+        "why": "Day-0 GRPO support for new open models."
+      },
+      {
+        "id": "gh-rlinf",
+        "feed_url": "https://github.com/RLinf/RLinf/releases.atom",
+        "index_url": "https://github.com/RLinf/RLinf",
+        "why": "Embodied and VLA RL infrastructure."
+      },
+      {
+        "id": "gh-art",
+        "feed_url": "https://github.com/OpenPipe/ART/releases.atom",
+        "index_url": "https://github.com/OpenPipe/ART",
+        "why": "ART and serverless RL releases."
+      },
+      {
+        "id": "arxiv-async-rl",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=abs:%22asynchronous%22+AND+abs:%22reinforcement+learning%22+AND+abs:%22language+model%22&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.LG/recent",
+        "why": "New async/partial-rollout systems papers."
+      },
+      {
+        "id": "arxiv-mismatch",
+        "feed_url": "https://export.arxiv.org/api/query?search_query=abs:%22training-inference%22+AND+abs:%22reinforcement+learning%22&sortBy=submittedDate&sortOrder=descending&max_results=50",
+        "index_url": "https://arxiv.org/list/cs.LG/recent",
+        "why": "New train/inference mismatch and numerics papers."
+      }
+    ],
+    "talks": [
+      {
+        "id": "stanford-online",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBa5G_ESCn8Yd4vw5U-gIcg",
+        "index_url": "https://www.youtube.com/@stanfordonline",
+        "why": "Posts CS336, CS224R, CS25 and CME295 lectures; the RL lectures of each new term land here."
+      },
+      {
+        "id": "ai-engineer",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA",
+        "index_url": "https://www.youtube.com/@aiDotEngineer",
+        "why": "Reasoning and RL track talks from practitioners (Will Brown, Kyle Corbitt, Daniel Han, Nathan Lambert)."
+      },
+      {
+        "id": "rail-berkeley",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4e_-TvgALrwE1dUPvF_UTQ",
+        "index_url": "https://rail.eecs.berkeley.edu/deeprlcourse/",
+        "why": "Sergey Levine's CS 185/285 deep RL lectures, including the LLM RL lecture."
+      },
+      {
+        "id": "nathan-lambert",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCayQjCHzSnqPszcHNMmfkSg",
+        "index_url": "https://rlhfbook.com",
+        "why": "Post-training course lectures and RLVR talks from Ai2's post-training lead."
+      },
+      {
+        "id": "hugging-face",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+        "index_url": "https://www.youtube.com/@HuggingFace",
+        "why": "Live workshops on RL for agents with open tools."
+      },
+      {
+        "id": "berkeley-rdi",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB67PxhB5LAWEbI4etQS7aw",
+        "index_url": "https://rdi.berkeley.edu/",
+        "why": "LLM agents MOOC lectures (reasoning, self-improvement, RL training recipes)."
+      },
+      {
+        "id": "sasha-rush",
+        "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCnH8mxROOqii6gesCmMRzQ",
+        "index_url": "https://www.youtube.com/@srush_nlp",
+        "why": "Occasional long-form survey talks on reasoning and test-time scaling."
+      },
+      {
+        "id": "cs336",
+        "feed_url": "",
+        "index_url": "https://cs336.stanford.edu/",
+        "why": "Course page; new term's post-training/RLVR lectures and the GRPO assignment."
+      },
+      {
+        "id": "cs224r",
+        "feed_url": "",
+        "index_url": "https://cs224r.stanford.edu/",
+        "why": "Stanford deep RL course with LLM RL guest lectures and slides."
+      },
+      {
+        "id": "neurips-icml-tutorials",
+        "feed_url": "",
+        "index_url": "https://neurips.cc/virtual/2026/events/tutorial",
+        "why": "Check each conference's tutorial list for an RL-for-LLMs tutorial with a public recording."
+      }
+    ],
+    "podcasts": [
+      {
+        "id": "dwarkesh-podcast",
+        "feed_url": "https://www.dwarkesh.com/feed",
+        "index_url": "https://www.dwarkesh.com/podcast",
+        "why": "Long interviews with frontier RL researchers, each with a full timestamped transcript on the page."
+      },
+      {
+        "id": "latent-space",
+        "feed_url": "https://www.latent.space/feed",
+        "index_url": "https://www.latent.space/",
+        "why": "Frequent episodes with lab post-training and RL leads; transcripts as VTT linked from each episode page."
+      },
+      {
+        "id": "cognitive-revolution",
+        "feed_url": "https://feeds.megaphone.fm/RINTP3108857801",
+        "index_url": "https://www.cognitiverevolution.ai/",
+        "why": "Long practitioner interviews (RL fine-tuning, Chinese lab RL leads) with full transcripts on the site."
+      },
+      {
+        "id": "training-data-sequoia",
+        "feed_url": "https://feeds.megaphone.fm/trainingdata",
+        "index_url": "https://sequoiacap.com/podcast/training-data-deep-research/",
+        "why": "Interviews with agent and environment builders (OpenAI Deep Research, Prime Intellect) with transcripts."
+      },
+      {
+        "id": "mad-podcast",
+        "feed_url": "https://anchor.fm/s/f2ee4948/podcast/rss",
+        "index_url": "https://www.youtube.com/watch?v=gTlxCrsUcFM",
+        "why": "Occasional frontier-lab RL interviews (Anthropic, OpenAI); transcripts only via YouTube captions."
+      },
+      {
+        "id": "talkrl",
+        "feed_url": "https://feeds.transistor.fm/talkrl",
+        "index_url": "https://www.talkrl.com/",
+        "why": "Long-running RL-specialist podcast; mostly classic RL, worth scanning for LLM-RL episodes."
+      }
+    ]
+  }
+}

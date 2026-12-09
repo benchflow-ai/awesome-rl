@@ -1,0 +1,32 @@
+# Notes — "Tongyi DeepResearch: A New Era of Open-Source AI Researchers" (with the Tongyi DeepResearch Technical Report)
+**Authors:** Tongyi DeepResearch Team, Tongyi Lab (Alibaba Group) · **Venue/Year:** blog, September 16, 2025; technical report arXiv 2510.24701 (v3 May 2026) · **URL:** https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/ (report: https://arxiv.org/abs/2510.24701) · **Type:** blog + report
+
+## Summary
+Tongyi DeepResearch is a 30.5B-total, 3.3B-active agent built on Qwen3-30B-A3B-Base for long-horizon information seeking, released with weights and code. The blog and the report describe the whole pipeline: agentic continual pre-training (mid-training) on synthesised agent-behaviour data at 32K and then 128K context, SFT for cold start, then on-policy agentic RL, then model merging. The RL section is the useful part for practitioners because it is candid about what mattered. The algorithm is a modest GRPO variant (token-level loss, clip-higher, leave-one-out baseline, some negative samples excluded), and the team says the algorithm was not the deciding factor: synthetic data quality and a stable, deterministic tool environment were. Supporting evidence includes an experiment where training directly on the BrowseComp test set did worse than training on their synthetic data, a cached and fault-tolerant tool sandbox, an offline Wikipedia environment for cheap ablations, and an automatic curriculum that keeps refreshing the active training set with problems of moderate difficulty. The report states 32.9 on Humanity's Last Exam, 43.4 on BrowseComp and 75.0 on xbench-DeepSearch.
+
+## Key points
+- **Training stages:** Agentic CPT, then Agentic SFT, then Agentic RL, described as one end-to-end loop. Mid-training starts at 32K context and moves to 128K with 64K to 128K agentic-behaviour sequences.
+- **RL algorithm:** strictly on-policy GRPO with token-level policy-gradient loss, clip-higher, and a leave-one-out baseline for lower-variance advantages. No dynamic sampling; larger batch and group sizes instead.
+- **Negative samples:** an unfiltered set of negative rollouts degraded stability (the blog calls the symptom "format collapse"); they exclude some negatives from the loss, for example trajectories cut off by the length limit before producing an answer.
+- **Entropy:** reward rises steadily while policy entropy stays high; they attribute this to the non-stationary web environment and use no explicit entropy bonus.
+- **Data over algorithm:** training on the BrowseComp test set itself gave "substantially poorer" results than their synthetic data, which they explain by the noisier distribution of small human-annotated sets.
+- **Environments:** a real-tool sandbox (search, visit, Python, Google Scholar, file parser) with QPS limits, caching, timeout-and-retry and failover to backup providers; and a simulated environment built on a 2024 Wikipedia database with local RAG tools for fast, cheap iteration.
+- **Infrastructure:** a step-level asynchronous RL loop on top of rLLM, with separate servers for model inference and tool calls.
+- **Curriculum:** drop problems the SFT model always solves or always fails; during RL, a background process re-samples the full pool with recent checkpoints and swaps mastered problems for newly moderate ones when reward plateaus.
+- **Context-length ablation:** with a curriculum chosen by a 64K-context model, the 32K-context model's responses got shorter during RL, which the authors read as RL pushing a constrained model toward more efficient solutions.
+- **Inference:** plain ReAct plus a "Heavy Mode" (IterResearch, parallel research agents and a synthesis agent) that rebuilds a compact workspace each round.
+- **Limitations stated by the authors:** 128K context is still insufficient for the hardest tasks, partial rollouts are not yet used, and training covers specific prompts and predefined tool sets.
+
+## Verified quotes
+- "We consider that the algorithm is important but not the only decisive factor in the success of Agentic RL. We have experimented with many different algorithms and tricks, and find that data and stability of the training environment are likely the more critical components in determining whether the RL works." — https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/
+- "Interestingly, we have tested to train the model directly on the BrowseComp testing set, but the results are substantially poorer than when using our synthetic data." — https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/
+- "We attribute this to the non-stationary nature of the web environment, which naturally fosters a robust, adaptive policy and obviates the need for explicit entropy regularization." — https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/
+- "The primary motivation for these modifications is not algorithmic novelty but the pragmatic pursuit of a more efficient and stable training paradigm." — https://arxiv.org/abs/2510.24701 (§3.4.3)
+- "We first build an offline environment based on the 2024 Wikipedia database and develop a suite of local RAG tools to simulate the web environment." — https://arxiv.org/abs/2510.24701 (§3.4.3)
+- "for a model with a limited context, RL training on a curriculum designed for a more capable model can force it to discover more efficient solutions." — https://arxiv.org/abs/2510.24701 (§4.4)
+
+## Why it matters for RL practitioners
+This is the most complete open account of training a search agent with RL, and its main lesson transfers beyond search: before tuning the algorithm, make the environment deterministic (cache, retry, fail over) and make the data hard but solvable for the current policy, refreshed as the policy improves. The BrowseComp-test-set anecdote is a useful warning against training on small, noisy human sets even when they match the target exactly. The algorithmic choices (on-policy, leave-one-out, excluding truncated negatives) are a reasonable default to copy. Two cautions: the pipeline depends on a large synthetic-data machine and on agentic mid-training that most teams will not reproduce, so the RL stage alone may not deliver the same gains; and the headline benchmark numbers are the authors' own runs against live search tools, which change over time.
+
+## Themes
+4b tool use, search & deep research · 5 environments (simulated vs real, sandbox stability) · 3 RLVR recipes · 8 infrastructure (asynchronous rollouts) · 9 scaling (context length)

@@ -1,0 +1,2508 @@
+[
+ {
+  "title": "2025 LLM Year in Review",
+  "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+  "reason": "RLVR part is a few paragraphs of a broad year review; its points (RLVR as a new stage, jaggedness, benchmarks as verifiable environments) are covered by the o1 post, Yao, Wei and Karpathy's Animals vs Ghosts already listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Thoughts on AI progress (Dec 2025)",
+  "url": "https://www.dwarkesh.com/p/thoughts-on-ai-progress-dec-2025",
+  "reason": "Its RL argument (labs pre-baking skills in RL environments means no human-like learner yet) is restated and extended in Patel's June 2026 essay, which is listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Why I don't think AGI is right around the corner",
+  "url": "https://www.dwarkesh.com/p/timelines-june-2025",
+  "reason": "Continual-learning argument, not RL-specific; superseded by the June 2026 essay.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The data black hole at the center of AI",
+  "url": "https://www.dwarkesh.com/p/the-sample-efficiency-black-hole",
+  "reason": "RL-as-synthetic-data framing overlaps the two Patel pieces listed; a third Patel entry would not earn its place.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RLVR might be disproportionately bad at science",
+  "url": "https://www.dwarkesh.com/p/rlvr-might-be-disproportionately",
+  "reason": "Belongs to section 10 (RL for science) if anywhere; history-of-science argument about slow verification loops.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Extreme Inefficiency of RL for Frontier Models",
+  "url": "https://www.tobyord.com/writing/inefficiency-of-reinforcement-learning",
+  "reason": "Not a separate entry: linked as the companion inside Ord's How Well Does RL Scale? entry, with Patel's piece covering the bits-per-sample side better.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The promise of reasoning models",
+  "url": "https://epoch.ai/gradient-updates/the-promise-of-reasoning-models",
+  "reason": "Earlier (Feb 2025) Epoch take; How far can reasoning models scale? has the better compute accounting.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Elicitation, the simplest way to understand post-training",
+  "url": "https://www.interconnects.ai/p/elicitation-theory-of-post-training",
+  "reason": "An analogy (F1 season vs chassis) without RL-specific evidence; the elicitation debate is covered with more substance by Patel and Millidge.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Why reasoning models will generalize",
+  "url": "https://www.interconnects.ai/p/why-reasoning-models-will-generalize",
+  "reason": "A forecast with no evidence of its own; What comes next with reinforcement learning is the stronger Lambert piece for this section.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How to scale RL",
+  "url": "https://www.interconnects.ai/p/the-new-rl-scaling-laws",
+  "reason": "Commentary on ScaleRL; belongs to section 9 (measured scaling) next to the paper.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Frontier post-training recipe review with Finbarr Timbers",
+  "url": "https://www.interconnects.ai/p/frontier-post-training-recipe-review",
+  "reason": "Recipe history (InstructGPT to 2026 multi-teacher on-policy distillation); belongs to section 3 or the talks section (it is a podcast with slide notes).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Cheap RL tasks will waste compute",
+  "url": "https://www.mechanize.work/blog/cheap-rl-tasks-will-waste-compute/",
+  "reason": "Environment-quality economics; belongs to section 5 (environments).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reward is enough",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0004370221000862",
+  "reason": "2021 hypothesis paper with no LLM evidence; Era of Experience is the current statement of the same view. URL returns 403 to scripts.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2501.12948",
+  "reason": "Changed the conversation, but it is a model report with an open recipe; section 3 owns it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+  "url": "https://arxiv.org/abs/2504.13837",
+  "reason": "The key empirical skeptic paper; section 3 owns it. The section 1 intro points to it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "On DeepSeek and Export Controls",
+  "url": "https://www.darioamodei.com/post/on-deepseek-and-export-controls",
+  "reason": "Mostly policy; its one RL-scaling statement ('Spending $1M instead of $0.1M is enough to get huge gains') is quoted in Epoch's How far can reasoning models scale?, which is listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling Reinforcement Learning: Environments, Reward Hacking, Agents, Scaling Data",
+  "url": "https://newsletter.semianalysis.com/p/scaling-reinforcement-learning-environments-reward-hacking-agents-scaling-data",
+  "reason": "Partly paywalled industry analysis; better placed in section 9 or companies & landscape if the full text can be checked.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Thoughts on Toby Ord's AI scaling series",
+  "url": "https://www.lesswrong.com/posts/9enaudxKArpGZ9DrZ/thoughts-on-toby-ords-ai-scaling-series",
+  "reason": "Secondary commentary; Epoch's reply to Ord is the stronger critique with data.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LoRA Without Regret",
+  "url": "https://thinkingmachines.ai/blog/lora/",
+  "reason": "Has measured evidence that policy-gradient RL absorbs little information per episode (so low-rank adapters suffice); belongs to section 8 or 2. Worth a cross-mention from the information-inefficiency entries.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Life lessons from reinforcement learning",
+  "url": "https://www.jasonwei.net/blog",
+  "reason": "Personal essay using RL as a metaphor; nothing for a practitioner.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "I expect rapid progress but not towards general superintelligence",
+  "url": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+  "reason": "About AI-assisted research and RSI, only touches RL environments in passing.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Deep Reinforcement Learning from Human Preferences (Christiano et al. 2017)",
+  "url": "https://arxiv.org/abs/1706.03741",
+  "reason": "Reward learning from preferences; belongs in section 6.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Fine-Tuning Language Models from Human Preferences (Ziegler et al. 2019)",
+  "url": "https://arxiv.org/abs/1909.08593",
+  "reason": "Its abstract and contribution are reward learning for language; section 6. The per-token KL penalty it introduced is covered through InstructGPT.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Learning to summarize from human feedback (Stiennon et al. 2020)",
+  "url": "https://arxiv.org/abs/2009.01325",
+  "reason": "Reward-model and RLHF history; section 6 or 1.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Implementation Matters in Deep Policy Gradients (Engstrom et al. 2020)",
+  "url": "https://arxiv.org/abs/2005.12729",
+  "reason": "Folded into the PPO entry as a quoted secondary link instead of a standalone entry (robotics setting).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The 37 Implementation Details of Proximal Policy Optimization",
+  "url": "https://iclr-blog-track.github.io/2022/03/25/ppo-implementation-details/",
+  "reason": "Robotics and Atari PPO; the RLHF version (N Implementation Details) covers what LLM practitioners need.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Group Relative Policy Optimization (GRPO) — Cameron R. Wolfe",
+  "url": "https://cameronrwolfe.substack.com/p/grpo",
+  "reason": "Good explainer but overlaps with DeepSeekMath §4.1 and RLHF Book ch. 6; kept his PPO guide instead because PPO is the harder algorithm to learn from papers.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ReMax: A Simple, Effective, and Efficient Reinforcement Learning Method for Aligning Large Language Models",
+  "url": "https://arxiv.org/abs/2310.10505",
+  "reason": "Same idea as RLOO with a greedy baseline; RLOO has the wider adoption and the stronger argument.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning",
+  "url": "https://arxiv.org/abs/2504.02546",
+  "reason": "Incremental over GRPO/Dr. GRPO; adds nothing a reader needs beyond those entries.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Geometric-Mean Policy Optimization",
+  "url": "https://arxiv.org/abs/2507.20673",
+  "reason": "Available in verl and TRL, but no model-report adoption found; GSPO/SAPO cover the sequence-level idea.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Soft Adaptive Policy Optimization (SAPO)",
+  "url": "https://arxiv.org/abs/2511.20347",
+  "reason": "Included as a secondary link inside the GSPO entry (trained Qwen3-VL) rather than as its own entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Maximum Likelihood Reinforcement Learning (MaxRL)",
+  "url": "https://arxiv.org/abs/2602.02710",
+  "reason": "Interesting 2026 objective but early traction (about 40 citations) and not yet in verl or TRL; revisit.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LUSPO and VESPO",
+  "url": "https://arxiv.org/abs/2602.05261",
+  "reason": "In TRL as loss options but little traction yet (VESPO: https://arxiv.org/abs/2602.10693).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reasoning with Exploration: An Entropy Perspective",
+  "url": "https://arxiv.org/abs/2506.14758",
+  "reason": "Third entropy paper; the entropy-mechanism and forking-token papers cover the topic with clearer interventions.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning",
+  "url": "https://arxiv.org/abs/2506.01347",
+  "reason": "About what RLVR does to the sampling distribution; better placed in section 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs",
+  "url": "https://arxiv.org/abs/2505.12929",
+  "reason": "Low traction; the forking-token and CISPO entries cover the low-probability-token issue.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "BAPO: Stabilizing Off-Policy Reinforcement Learning for LLMs via Balanced Policy Optimization with Adaptive Clipping",
+  "url": "https://arxiv.org/abs/2510.18927",
+  "reason": "Low traction; Qwen formulation paper and DPPO cover clipping under off-policy updates.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Group-Relative REINFORCE Is Secretly an Off-Policy Algorithm",
+  "url": "https://arxiv.org/abs/2509.24203",
+  "reason": "Theory overlapping the Qwen formulation paper; low adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "What's Behind PPO's Collapse in Long-CoT? Value Optimization Holds the Secret (VC-PPO)",
+  "url": "https://arxiv.org/abs/2503.01491",
+  "reason": "Precursor folded into VAPO, which cites and extends it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "VinePPO: Refining Credit Assignment in RL Training of LLMs",
+  "url": "https://arxiv.org/abs/2410.01679",
+  "reason": "Credit assignment via Monte Carlo value estimates; better placed in section 4a.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Art of Scaling Reinforcement Learning Compute for LLMs (ScaleRL)",
+  "url": "https://arxiv.org/abs/2510.13786",
+  "reason": "Owned by section 9; cited inside the CISPO entry for its loss comparison.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DeepSeek-V3.2 (unbiased KL estimate, off-policy sequence masking)",
+  "url": "https://arxiv.org/abs/2512.02556",
+  "reason": "Model report; section 3. Its GRPO changes are reachable through the TRL Paper Index entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+  "url": "https://arxiv.org/abs/2501.12599",
+  "reason": "Model report; section 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Defeating the Training-Inference Mismatch via FP16",
+  "url": "https://arxiv.org/abs/2510.26788",
+  "reason": "Numerics side of the mismatch; section 8.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Every Step Evolves (Ring-1T, IcePop masked importance sampling)",
+  "url": "https://arxiv.org/abs/2510.18855",
+  "reason": "Model report with a masked-IS variant; section 3 or 8. TIS entry plus TRL index cover masked IS.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Asynchronous RLHF: Faster and More Efficient Off-Policy RL for Language Models",
+  "url": "https://arxiv.org/abs/2410.18252",
+  "reason": "Async/off-policy training systems; section 8.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Preference Fine-Tuning of LLMs Should Leverage Suboptimal, On-Policy Data",
+  "url": "https://arxiv.org/abs/2404.14367",
+  "reason": "Strong paper, but 2d is meant to be brief and Xu et al. gives the more direct PPO-vs-DPO evidence; when in doubt, left out.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+  "url": "https://arxiv.org/abs/2604.13016",
+  "reason": "High early citations but overlaps the Thinking Machines post and GKD for a reader choosing a method; revisit if it becomes the standard OPD reference.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "MOPD: Multi-Teacher On-Policy Distillation",
+  "url": "https://arxiv.org/abs/2606.30406",
+  "reason": "Model-pipeline detail (multi-teacher OPD); section 3 if anywhere.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Self-Distilled Reasoner: On-Policy Self-Distillation (OPSD)",
+  "url": "https://arxiv.org/abs/2601.18734",
+  "reason": "Mentioned as a secondary link in the SDPO entry; same idea with a privileged-solution teacher.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How frontier models train on outcomes in 2026 (Hugging Face blog)",
+  "url": "https://huggingface.co/blog/sergiopaniego/agentic-rl-2026",
+  "reason": "Useful map of which model reports use which algorithm, but it is a survey of model reports; suggest for section 1 or 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "A Survey of Reinforcement Learning for Large Reasoning Models",
+  "url": "https://arxiv.org/abs/2509.08827",
+  "reason": "Survey; secondary. The RLHF Book chapter is the better map for algorithms.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Magistral",
+  "url": "https://arxiv.org/abs/2506.10910",
+  "reason": "Low traction (about 50 citations); its tricks (no KL, clip-higher, loss normalisation, language reward) are indexed in the RLHF Book chapter; the RL-on-text-keeps-multimodal finding is interesting but not central.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "MiniMax-M1",
+  "url": "https://arxiv.org/abs/2506.13585",
+  "reason": "CISPO belongs to §2 and the precision/infra fixes to §8; as a reasoning-recipe disclosure it adds less than DeepSeek-V3.2.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Nemotron-Cascade 2",
+  "url": "https://arxiv.org/abs/2603.19220",
+  "reason": "Linked inline through Nemotron-Cascade in the AceReason entry; its multi-domain on-policy distillation overlaps DeepSeek-V4's disclosure.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Seed1.5-Thinking",
+  "url": "https://arxiv.org/abs/2504.13914",
+  "reason": "Discloses less recipe detail than Skywork-OR1 or AceReason; its algorithms (VAPO, DAPO) live in §2.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "MiMo: Unlocking the Reasoning Potential of Language Model",
+  "url": "https://arxiv.org/abs/2505.07608",
+  "reason": "RL details overlap Skywork-OR1 and AceReason; the pretraining-for-reasoning half is out of scope.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "GLM-4.5 / GLM-5 / Kimi K2.5 / Kimi K3 technical reports",
+  "url": "https://arxiv.org/abs/2607.24653",
+  "reason": "Agentic model reports (§4 if anywhere); their reasoning-RL disclosure is thinner than DeepSeek-V3.2 and V4.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DeepScaleR (Agentica blog)",
+  "url": "https://pretty-radio-b75.notion.site/DeepScaleR-Surpassing-O1-Preview-with-a-1-5B-Model-by-Scaling-RL-19681902c1468005bed8ca303013a4e2",
+  "reason": "Blog-only recipe on a Notion page; superseded by Skywork-OR1 and AceReason, which publish ablations; its dataset lives on in ProRL and one-shot RLVR.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "POLARIS (HKU NLP blog)",
+  "url": "https://hkunlp.github.io/blog/2025/Polaris/",
+  "reason": "Useful temperature and difficulty curricula, but limited traction and overlaps Skywork-OR1 and AceReason.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Teaching Large Language Models to Reason with Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2403.04642",
+  "reason": "Pre-R1 finding that RL does not explore beyond SFT solutions; superseded by Yue et al. with far more evidence.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Demystifying Long Chain-of-Thought Reasoning in LLMs",
+  "url": "https://arxiv.org/abs/2502.03373",
+  "reason": "Early practical study; its findings (error correction present in base models, length reward shaping) are covered by Gandhi et al., SimpleRL-Zoo and Skywork-OR1.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Echo Chamber: RL Post-training Amplifies Behaviors Learned in Pretraining",
+  "url": "https://arxiv.org/abs/2504.07912",
+  "reason": "Controlled from-scratch study; the Interplay paper is the more conclusive successor in the same design.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Invisible Leash: Why RLVR May or May Not Escape Its Origin",
+  "url": "https://arxiv.org/abs/2507.14843",
+  "reason": "Same conclusion as Yue et al. with a different metric; adds little beside it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SFT Memorizes, RL Generalizes",
+  "url": "https://arxiv.org/abs/2501.17161",
+  "reason": "Toy settings (card game, navigation); RL's Razor gives the mechanism for the RL-vs-SFT difference. Could fit §1 as a framing paper.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Does Math Reasoning Improve General LLM Capabilities?",
+  "url": "https://arxiv.org/abs/2507.00432",
+  "reason": "Same RL-forgets-less finding as RL's Razor, which explains it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Retaining by Doing: The Role of On-Policy Data in Mitigating Forgetting",
+  "url": "https://arxiv.org/abs/2510.18874",
+  "reason": "Same finding and mechanism (on-policy data) as RL's Razor.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Beyond the 80/20 Rule: High-Entropy Minority Tokens",
+  "url": "https://arxiv.org/abs/2506.01939",
+  "reason": "Already an entry in §2.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Understanding R1-Zero-Like Training (Dr. GRPO)",
+  "url": "https://arxiv.org/abs/2503.20783",
+  "reason": "Entry lives in §2; mentioned inline in 3b for its base-model findings.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RL Squeezes, SFT Expands",
+  "url": "https://arxiv.org/abs/2509.21128",
+  "reason": "Modest traction; its trajectory-graph analysis overlaps the sharpening papers already listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "e3: Learning to Explore Enables Extrapolation of Test-Time Compute",
+  "url": "https://arxiv.org/abs/2506.09026",
+  "reason": "Exploration recipe for test-time extrapolation; better placed in §2 or §9; POPE covers the hard-problem exploration point here.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Can Large Reasoning Models Self-Train?",
+  "url": "https://arxiv.org/abs/2505.21444",
+  "reason": "Its collapse-under-self-reward result is subsumed by the 2026 URLVR study.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Unreasonable Effectiveness of Entropy Minimization / RENT / EMPO / No Free Lunch",
+  "url": "https://arxiv.org/abs/2505.15134",
+  "reason": "Same intrinsic-sharpening family as INTUITOR; the URLVR study covers all of them.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+  "url": "https://arxiv.org/abs/2508.05004",
+  "reason": "Challenger/solver self-play with majority-vote pseudo-labels; Absolute Zero is the grounded version (executor-checked).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Language Self-Play / SvS (Self-play with Variational problem Synthesis)",
+  "url": "https://arxiv.org/abs/2508.14029",
+  "reason": "Low traction or overlap with Absolute Zero and SPIRAL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning via Self-Distillation (SDPO) and On-Policy Self-Distillation (OPSD)",
+  "url": "https://arxiv.org/abs/2601.20802",
+  "reason": "2026's most-cited RL-adjacent trend, but an objective family; SDPO is already an entry in §2.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "2026 pass@k debate follow-ups (2607.20543, 2609.22547, 2610.39295, 2606.15455)",
+  "url": "https://arxiv.org/abs/2607.20543",
+  "reason": "No traction yet (14 citations or fewer each); revisit in 2027.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Learning to Reason with LLMs (OpenAI o1 blog)",
+  "url": "https://openai.com/index/learning-to-reason-with-llms/",
+  "reason": "Discloses no method; the framing belongs to §1.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Position: The Hidden Costs and Measurement Gaps of RLVR (old list §3)",
+  "url": "https://arxiv.org/abs/2509.21882",
+  "reason": "Position paper; its measurement concerns are shown with primary evidence by Spurious Rewards and Wu et al.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "R1-Searcher",
+  "url": "https://arxiv.org/abs/2503.05592",
+  "reason": "Concurrent with Search-R1 and teaches the same lesson; Search-R1 is far more adopted (about 1.9k vs 0.3k citations, 5.6k-star repo).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "WebDancer",
+  "url": "https://arxiv.org/abs/2505.22648",
+  "reason": "Part of the Tongyi WebAgent family; the Tongyi DeepResearch entry covers the same pipeline in more detail.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "WebSailor / WebSailor-V2",
+  "url": "https://arxiv.org/abs/2507.02592",
+  "reason": "Data-synthesis side of the Tongyi agents, covered by the Tongyi DeepResearch entry; the V2 arXiv abstract (2509.13305) is a verbatim copy of V1's, so V2 could not be described from its abstract.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ReSum",
+  "url": "https://arxiv.org/abs/2509.13313",
+  "reason": "Context summarization for search agents; MEM1, Kimi-Researcher and Forge already cover context management in RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Information Gain-based Policy Optimization (IGPO)",
+  "url": "https://arxiv.org/abs/2510.14967",
+  "reason": "Turn-level intrinsic reward for search agents; overlaps the turn-level credit paper and GiGPO, and adoption is moderate. When in doubt, out.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agentic RL with Implicit Step Rewards (iStar)",
+  "url": "https://arxiv.org/abs/2509.19199",
+  "reason": "Another step-level credit method on ALFWorld/WebShop-scale tasks; does not add a lesson beyond GiGPO and SWEET-RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Hindsight Credit Assignment for Long-Horizon LLM Agents (HCAPO)",
+  "url": "https://arxiv.org/abs/2603.08754",
+  "reason": "Incremental over GiGPO-style methods on WebShop/ALFWorld; mentioned in the GiGPO note.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Hierarchy-of-Groups Policy Optimization (HGPO)",
+  "url": "https://arxiv.org/abs/2602.22817",
+  "reason": "A fix to GiGPO's step grouping; referenced in the GiGPO deep note instead of a separate entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Graph-Based Credit Assignment for Agentic RL (GraphGPO)",
+  "url": "https://arxiv.org/abs/2605.26684",
+  "reason": "Recent and incremental on GiGPO; little traction yet.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "From Reasoning to Agentic: Credit Assignment in RL for LLMs (survey)",
+  "url": "https://arxiv.org/abs/2604.09459",
+  "reason": "Single-author 2026 survey with an interesting audit, but the agentic-RL survey already serves as the map; revisit if it gains adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SkillRL",
+  "url": "https://arxiv.org/abs/2602.08234",
+  "reason": "Highly cited for its age, but evaluated only on ALFWorld, WebShop and search QA; unclear what a practitioner takes from it beyond 'add a skill library'. When in doubt, out.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Self-Distilled Agentic Reinforcement Learning (SDAR)",
+  "url": "https://arxiv.org/abs/2605.15155",
+  "reason": "Recent RL plus on-policy self-distillation on toy agent benchmarks; better judged with section 2 on on-policy distillation.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Demystifying Reinforcement Learning in Agentic Reasoning",
+  "url": "https://arxiv.org/abs/2510.11701",
+  "reason": "A useful checklist, but its practical points overlap SimpleTIR, ReTool and rStar2-Agent; cut for space.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ToolRL: Reward is All Tool Learning Needs",
+  "url": "https://arxiv.org/abs/2504.13958",
+  "reason": "Reward-design study for function calling; cut for space here, a candidate for section 6 (reward design).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Nemotron-Research-Tool-N1",
+  "url": "https://arxiv.org/abs/2505.00024",
+  "reason": "Overlaps ToolRL; lower adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SPIRAL",
+  "url": "https://arxiv.org/abs/2506.24119",
+  "reason": "Self-play on zero-sum games to improve reasoning; fits section 3 or 5 better than agentic RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LMRL Gym",
+  "url": "https://arxiv.org/abs/2311.18232",
+  "reason": "A benchmark suite of multi-turn RL environments; belongs in section 5.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Fine-Tuning Large Vision-Language Models as Decision-Making Agents via RL",
+  "url": "https://arxiv.org/abs/2405.10292",
+  "reason": "General VLM decision-making (card games, ALFWorld); DigiRL carries the same Berkeley line for GUI agents.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Kimi K2: Open Agentic Intelligence",
+  "url": "https://arxiv.org/abs/2507.20534",
+  "reason": "Its agentic part is mainly SFT data synthesis; the RL belongs with section 3's model reports. Kimi-Researcher and Kimi K2.5 cover Moonshot's agentic RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+  "url": "https://arxiv.org/abs/2602.15763",
+  "reason": "Mostly coding-agent RL; for 4c or section 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Nemotron 3 Super",
+  "url": "https://arxiv.org/abs/2604.12374",
+  "reason": "General model report; its multi-environment RL fits sections 3 and 5.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Aligning to What? Rethinking Agent Generalization in MiniMax M2",
+  "url": "https://huggingface.co/blog/MiniMax-AI/aligning-to-what",
+  "reason": "A real lesson (generalization means robustness to perturbations across the whole trajectory) but no RL detail; the Forge post covers MiniMax's agent RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenAI: Introducing deep research",
+  "url": "https://openai.com/index/introducing-deep-research/",
+  "reason": "Announcement with little training detail beyond end-to-end RL on browsing and reasoning tasks; nothing a practitioner can reuse.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ZeroGUI",
+  "url": "https://arxiv.org/abs/2505.23762",
+  "reason": "Auto task generation plus VLM reward for GUI RL; WebRL and WebGym cover the idea with more adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Proposer-Agent-Evaluator (PAE)",
+  "url": "https://arxiv.org/abs/2412.13194",
+  "reason": "Same idea as ZeroGUI and WebRL's curriculum; moderate adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenCUA",
+  "url": "https://arxiv.org/abs/2508.09123",
+  "reason": "A strong open computer-use model, but trained with SFT on human demonstrations, not RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Mobile-Agent-v3 (GUI-Owl) and Mobile-Agent-v3.5",
+  "url": "https://arxiv.org/abs/2508.15144",
+  "reason": "Widely used repo, but the RL (TRPO, MRPO) is less detailed than MobileRL's recipe; kept one mobile entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SEAgent",
+  "url": "https://arxiv.org/abs/2508.04700",
+  "reason": "Self-evolving CUA evaluated on five applications; narrow.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DistRL",
+  "url": "https://arxiv.org/abs/2410.14803",
+  "reason": "Asynchronous infra for on-device agents; DigiRL covers the method, infra belongs in section 8.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "UI-TARS (v1)",
+  "url": "https://arxiv.org/abs/2501.12326",
+  "reason": "SFT and DPO on reflective traces; UI-TARS-2 is the RL report. The UI-TARS GitHub repo is archived.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning on Web Interfaces Using Workflow-Guided Exploration",
+  "url": "https://arxiv.org/abs/1802.08802",
+  "reason": "Pre-LLM history; current web-agent RL does not build on its method.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "WebShop",
+  "url": "https://arxiv.org/abs/2207.01206",
+  "reason": "An environment; belongs in section 5.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Chain-of-Agents, DeepAgent, Dr. Zero, REDSearcher, SFR-DeepResearch, MMSearch-R1",
+  "url": "https://arxiv.org/abs/2508.13167",
+  "reason": "Narrower or less-adopted variants of search and deep-research agent RL; none adds a lesson the kept entries lack.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agent Lightning, SkyRL-Agent, AgentRL, verl-agent (as a tool), OpenPipe ART library",
+  "url": "https://github.com/microsoft/agent-lightning",
+  "reason": "Frameworks; section 8 (verl-agent is linked from the GiGPO entry as its code).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Introducing Codex (codex-1)",
+  "url": "https://openai.com/index/introducing-codex/",
+  "reason": "One sentence on RL ('trained using reinforcement learning on real-world coding tasks in a variety of environments'); no environments, rewards or curves. Fails 'shows its work'.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Devstral / Devstral 2 (Mistral)",
+  "url": "https://mistral.ai/news/devstral-2-vibe-cli/",
+  "reason": "Release posts and model cards only; no description of RL training found.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SkyRL-v0 blog and SkyRL-Agent paper (SA-SWE-32B)",
+  "url": "https://arxiv.org/abs/2511.16108",
+  "reason": "Primarily a training framework; belongs in section 8. Its SWE result (39.4% from Qwen3-32B with RL on R2E-Gym) overlaps DeepSWE, which is listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "rLLM (Agentica)",
+  "url": "https://github.com/rllm-org/rllm",
+  "reason": "Framework; section 8. DeepSWE (trained with it) is listed here.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Qwen3-Coder: Agentic Coding in the World (blog)",
+  "url": "https://qwenlm.github.io/blog/qwen3-coder/",
+  "reason": "Thin RL disclosure (20,000 parallel environments, no curves). Folded into the Qwen3-Coder-Next report entry as a secondary link.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Composer: Building a fast frontier model with RL (Composer 1 blog)",
+  "url": "https://cursor.com/blog/composer",
+  "reason": "Superseded by the Composer 2 technical report, which covers the same infrastructure in far more detail.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Online RL for Cursor Tab",
+  "url": "https://cursor.com/blog/tab-rl",
+  "reason": "Not fetched separately; the real-time RL post covers the same technique, says it was first used on Tab, and extends it to the agent.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "An Early Preview of SWE-1.6 and Research Update",
+  "url": "https://cognition.com/blog/swe-1-6-preview",
+  "reason": "Folded into the SWE-1.5 entry as its 2026 follow-up link to avoid four Cognition entries.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Bootstrapping Composer with autoinstall",
+  "url": "https://cursor.com/blog/bootstrapping-composer-with-autoinstall",
+  "reason": "Folded into the Composer 2 entry as a companion link (environment setup by the previous model).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2207.01780",
+  "reason": "Historically important (unit tests plus a critic on CodeT5) but current coding-agent RL does not build on its actor-critic design; RLEF and AceCoder cover execution-feedback rewards for modern LLMs.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Verification Horizon: No Silver Bullet for Coding Agent Rewards",
+  "url": "https://arxiv.org/abs/2606.26300",
+  "reason": "Reward and verifier design for coding agents; better owned by section 6 (or 7). Flag to that section if absent.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym",
+  "url": "https://arxiv.org/abs/2611.30207",
+  "reason": "Strong evidence-backed audit of reward-label errors in SWE-Gym (false negatives concentrated in never-solved tasks), but released 2026-11-23 with no traction yet and no affiliation found. Revisit in a few months.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SWE-Master: Unleashing the Potential of Software Engineering Agents via Post-Training",
+  "url": "https://arxiv.org/abs/2602.03411",
+  "reason": "Mostly an SFT-plus-RL engineering report from the same group as SWE-World (listed); less distinct.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SWE-MiniSandbox, SPROUT, CodeMidas, LEGO-RL, SWE-Next, CodeScout (2026)",
+  "url": "https://arxiv.org/abs/2602.11210",
+  "reason": "2026 SWE-RL papers with little traction so far (2 to 16 citations each per OpenAlex). Watch list.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Skywork-SWE: Unveiling Data Scaling Laws for Software Engineering in LLMs",
+  "url": "https://arxiv.org/abs/2506.19290",
+  "reason": "SFT data scaling, not RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "BugPilot: Complex Bug Generation for Efficient Learning of SWE Skills",
+  "url": "https://arxiv.org/abs/2510.19898",
+  "reason": "Bug synthesis evaluated mainly through SFT; SWE-smith covers synthetic task generation with more adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SWE-Mirror: Scaling Issue-Resolving Datasets by Mirroring Issues Across Repositories",
+  "url": "https://arxiv.org/abs/2509.08724",
+  "reason": "Overlaps SWE-smith and SWE-rebench as a task source; lower adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards",
+  "url": "https://arxiv.org/abs/2506.11425",
+  "reason": "Guidance-augmented RLVR for sparse SWE rewards; idea is reasonable but results (9.4% to 22.4% on a 72B model) are weaker than listed open recipes and it adds less than the Nebius paper on the same base.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agentic Rubrics as Contextual Verifiers for SWE Agents",
+  "url": "https://arxiv.org/abs/2601.04171",
+  "reason": "Shown for test-time scaling, not RL; section 6 territory.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2507.14111",
+  "reason": "Kevin covers kernel RL with a clearer multi-turn recipe and explicit reward-hacking analysis.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "A Deep Dive into Scaling RL for Code Generation with Synthetic Data and Curricula",
+  "url": "https://arxiv.org/abs/2603.24202",
+  "reason": "Curriculum and synthetic-problem study on single-turn code; 4 citations; closer to section 5 curricula.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DeepCoder (Agentica, Together AI)",
+  "url": "https://www.together.ai/blog/deepcoder",
+  "reason": "Competitive-coding RLVR recipe; better placed with open recipes in section 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?",
+  "url": "https://arxiv.org/abs/2511.13646",
+  "reason": "No RL; scaffold self-modification.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SWE-bench Pro / SWE-bench",
+  "url": "https://arxiv.org/abs/2509.16941",
+  "reason": "Benchmarks, not RL; covered by awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Atropos (Nous Research)",
+  "url": "https://github.com/NousResearch/atropos",
+  "reason": "Archived 2026-07-04; Nous moved to forks of NeMo RL and NeMo Gym.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "GEM: A Gym for Agentic LLMs",
+  "url": "https://github.com/axon-rl/gem",
+  "reason": "Repo last pushed 2026-01-21 (over six months); 20 citations. Fails the alive rule.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "AgentGym / AgentGym-RL",
+  "url": "https://github.com/WooooDyy/AgentGym-RL",
+  "reason": "Repos last pushed Feb and May 2026, so not alive as a framework; the AgentGym-RL paper is already in section 4.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "HUD SDK (hud-python)",
+  "url": "https://github.com/hud-evals/hud-python",
+  "reason": "Active, but no public evidence found of outside teams training with it; HUD's verifier-design guide fits section 6.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Gymnasium",
+  "url": "https://github.com/Farama-Foundation/Gymnasium",
+  "reason": "The reset/step API that OpenEnv, TextArena and tau2 copy, but LLM RL practitioners rarely use it directly; acknowledged through the OpenEnv and tau2 lines.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SkillsBench (BenchFlow, ours)",
+  "url": "https://github.com/benchflow-ai/skillsbench",
+  "reason": "Ours. Widely cited (about 418 citations, 1.9k stars) but used as an evaluation target; found no training use at the level of the kept 5c entries (only a small third-party OpenEnv adaptation and an OpenReward wrapper). Held to the same bar, it does not clear it here.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "BenchFlow runtime (ours)",
+  "url": "https://github.com/benchflow-ai/benchflow",
+  "reason": "Ours; no outside training use found.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ARE: Scaling Up Agent Environments and Evaluations (Meta, Gaia2)",
+  "url": "https://arxiv.org/abs/2509.17158",
+  "reason": "Evaluation-focused platform; 38 citations and little outside training use found. Recheck in 2027.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "EnvScaler",
+  "url": "https://arxiv.org/abs/2601.05808",
+  "reason": "Overlaps Agent World Model, which compares against it (EnvScaler regresses on BFCLv3 and MCP-Universe in AWM's table).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Towards General Agentic Intelligence via Environment Scaling (AgentScaler)",
+  "url": "https://arxiv.org/abs/2509.13311",
+  "reason": "Overlaps AWM; its main finding (environment diversity matters) is carried by Lee's taxonomy and RLVE's held-out scaling result.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agent-World: Scaling Real-World Environment Synthesis",
+  "url": "https://arxiv.org/abs/2604.18292",
+  "reason": "Overlaps AWM and Prime Intellect's General Agent; strong citation pace (about 72), recheck later.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SETA: Scaling Environments for Terminal Agents",
+  "url": "https://arxiv.org/abs/2607.10891",
+  "reason": "Overlaps Endless Terminals, which has more traction (54 vs 25 citations).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Enigmata",
+  "url": "https://arxiv.org/abs/2505.19914",
+  "reason": "Puzzle generator overlapping Reasoning Gym; repo inactive since 2025.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SynLogic",
+  "url": "https://arxiv.org/abs/2505.19641",
+  "reason": "Logic-task synthesis overlapping Reasoning Gym; repo inactive since 2025.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Efficient Reinforcement Finetuning via Adaptive Curriculum Learning (AdaRFT)",
+  "url": "https://arxiv.org/abs/2504.05520",
+  "reason": "Overlaps Prompt Curriculum Learning; kept PCL because it needs no difficulty annotations. Section 3 may want it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Environment Scaling for Interactive Agentic Experience Collection: A Survey",
+  "url": "https://arxiv.org/abs/2511.09586",
+  "reason": "18 citations; Lee's taxonomy covers the framing more usefully.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "AutoEnv",
+  "url": "https://arxiv.org/abs/2511.19304",
+  "reason": "19 citations; its ~$4/environment figure is cited via Lee.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Golden Goose: synthesize RLVR tasks from unverifiable text",
+  "url": "https://arxiv.org/abs/2601.22975",
+  "reason": "12 citations; a data-synthesis trick that fits section 3 better if anywhere.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Learning to Build the Environment (2605.14392) and EnvFactory (2605.18703)",
+  "url": "https://arxiv.org/abs/2605.18703",
+  "reason": "9 and 29 citations, overlapping AWM/General Agent.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "BrowserGym-adjacent web environments: WebArena, OSWorld, CUA-Gym, WebGym",
+  "url": "https://arxiv.org/abs/2307.13854",
+  "reason": "Section 4d; pointer line in 5c.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "SWE-Gym, R2E-Gym, SWE-smith, Self-play SWE-RL",
+  "url": "https://arxiv.org/abs/2412.21139",
+  "reason": "Section 4c; pointer line in 5c.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "MLGym, Aviary, ScienceWorld and other science gyms",
+  "url": "https://arxiv.org/abs/2502.14499",
+  "reason": "Section 10; pointer line in 5c.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Absolute Zero",
+  "url": "https://arxiv.org/abs/2505.03335",
+  "reason": "Self-play reasoning with zero data; section 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RL Environments and RL for Science (SemiAnalysis)",
+  "url": "https://newsletter.semianalysis.com/p/rl-environments-and-rl-for-science",
+  "reason": "Market structure; Companies & landscape.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How to fully automate software engineering (Mechanize)",
+  "url": "https://www.mechanize.work/blog/how-to-fully-automate-software-engineering/",
+  "reason": "Thesis essay; section 1.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Environments Hub launch post (Prime Intellect)",
+  "url": "https://www.primeintellect.ai/blog/environments",
+  "reason": "Announcement only; linked inline from the verifiers entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RL Residency: A Retrospective (Prime Intellect)",
+  "url": "https://www.primeintellect.ai/blog/rl-residency-retrospective",
+  "reason": "Catalogue of resident projects with no data of its own.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Verifier and Reward Design for RL Environments (HUD)",
+  "url": "https://www.hud.ai/resources/verifier-reward-design-rl-environments",
+  "reason": "Section 6 (verifiers and rubrics).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Open Reward Standard python-sdk repo",
+  "url": "https://github.com/openrewardstandard/python-sdk",
+  "reason": "Repo inactive since 2026-03; the spec site and the openreward PyPI package (released 2026-11-30) are active, so the entry links the spec.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "tau-bench original repo",
+  "url": "https://github.com/sierra-research/tau-bench",
+  "reason": "Superseded by the tau2-bench repo; last push 2026-03.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Kanav Garg lifecycle slides",
+  "url": "",
+  "reason": "Not public; only a second-hand conference summary exists, so the talk is not listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Market and VC pieces: A Stargate for Data, a16z Deeptune, Wing, Felicis, Menlo, NEA, Invisible, TechCrunch, Sacra, Grep News, Everett Randle thread",
+  "url": "https://willdepue.substack.com/p/a-stargate-for-data",
+  "reason": "Fail 'shows its work' for this section or belong in Companies & landscape / section 1.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Shrinking the Generation-Verification Gap with Weak Verifiers (Weaver)",
+  "url": "https://arxiv.org/abs/2506.18203",
+  "reason": "Suggested in the brief, but v3 has no RL experiments: it is test-time candidate selection only. Belongs to awesome-evals §8, where it already is.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models",
+  "url": "https://arxiv.org/abs/2505.15801",
+  "reason": "Verifier benchmark with low traction (28 citations, OpenAlex); the pitfalls paper and TinyV teach the same lesson with RL experiments.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "VerifyBench: A Systematic Benchmark for Evaluating Reasoning Verifiers Across Domains",
+  "url": "https://arxiv.org/abs/2507.09884",
+  "reason": "Old list §4. Low traction (29 citations); static verifier evaluation with no RL; eval material.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "CompassVerifier",
+  "url": "https://arxiv.org/abs/2508.03686",
+  "reason": "Little adoption: 72 GitHub stars, last push 2025-08, 124 HF downloads/month for the 7B.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "xVerify",
+  "url": "https://arxiv.org/abs/2504.10481",
+  "reason": "Little adoption (151 stars, ~49 HF downloads/month for the 9B); its main value (a robust discriminative verifier) is covered inside the pitfalls paper's RL run.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "General-Reasoner",
+  "url": "https://arxiv.org/abs/2505.14652",
+  "reason": "Overlaps Crossing the Reward Bridge (generative verifier for free-form answers); kept the one with the cross-LLM agreement finding.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RM-R1: Reward Modeling as Reasoning",
+  "url": "https://arxiv.org/abs/2505.02387",
+  "reason": "Strong traction (235 citations) but overlaps DeepSeek-GRM (RL-trained generative RM) and Mahan et al. GenRM; one line too many.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "J1: Incentivizing Thinking in LLM-as-a-Judge via Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2505.10320",
+  "reason": "Judge training evaluated on judge benchmarks, not used as an RL reward; eval-judge material.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Process Reward Models That Think (ThinkPRM)",
+  "url": "https://arxiv.org/abs/2504.16828",
+  "reason": "Test-time best-of-N and search only; GenRM and the Qwen PRM lessons cover the idea for this section.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Rethinking Bradley-Terry Models in Preference-Based Reward Modeling",
+  "url": "https://arxiv.org/abs/2411.04991",
+  "reason": "Mostly theory, 65 citations; Mahan et al. give the practical BT vs generative trade-off.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenRubrics",
+  "url": "https://arxiv.org/abs/2510.07743",
+  "reason": "Good (171 citations) but covered in Wolfe's rubric walkthrough; kept the section under 35.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Online Rubrics Elicitation from Pairwise Comparisons",
+  "url": "https://arxiv.org/abs/2510.07284",
+  "reason": "60 citations; the 'rubrics must update during training' point is carried by Kimi K2, Verification Horizon and Wolfe.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Training AI Co-Scientists Using Rubric Rewards",
+  "url": "https://arxiv.org/abs/2512.23707",
+  "reason": "Rubric self-grading for research plans; better fit for §10 RL for science. Flag to that agent.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Exploring Reasoning Reward Model for Agents (Agent-RRM)",
+  "url": "https://arxiv.org/abs/2601.22154",
+  "reason": "16 citations; agent process rewards belong to §4a credit assignment.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLM-as-a-Verifier: A General-Purpose Verification Framework",
+  "url": "https://arxiv.org/abs/2607.05391",
+  "reason": "Mostly test-time verification; RL dense-feedback part is a small extension. Revisit if adopted as an RL reward.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning with Verifiable yet Noisy Rewards under Imperfect Verifiers",
+  "url": "https://arxiv.org/abs/2510.00915",
+  "reason": "Kept the more directly practical 2026 noise-tolerance study instead; one noisy-verifier paper is enough.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Features as Rewards (RLFR)",
+  "url": "https://arxiv.org/abs/2602.10067",
+  "reason": "Interesting interpretability-as-reward idea, one model, no adoption yet.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling Laws for Reward Model Overoptimization",
+  "url": "https://arxiv.org/abs/2210.10760",
+  "reason": "Canon, but it is the reward-hacking measurement paper; lives in §7.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Spurious Rewards: Rethinking Training Signals in RLVR",
+  "url": "https://arxiv.org/abs/2506.10947",
+  "reason": "From the old list §3; about what RLVR does, belongs in §3 or §7.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reward Hacking in Reinforcement Learning (Lilian Weng)",
+  "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+  "reason": "§7.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Asymmetry of Verification and Verifier's Law (Jason Wei)",
+  "url": "https://www.jasonwei.net/blog/asymmetry-of-verification-and-verifiers-law",
+  "reason": "Essay; §1 Why RL now.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research",
+  "url": "https://arxiv.org/abs/2511.19399",
+  "reason": "Per the brief, lives in §4b; mentioned via Wolfe's walkthrough.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenAI reinforcement fine-tuning graders guide",
+  "url": "https://developers.openai.com/api/docs/guides/graders",
+  "reason": "OpenAI is deprecating graders and the fine-tuning platform is closed to new users.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Evaluating the Effectiveness of LLM-Evaluators (Eugene Yan)",
+  "url": "https://eugeneyan.com/writing/llm-evaluators/",
+  "reason": "Old list §4: eval-judge material, stays in awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Creating an LLM-as-a-Judge That Drives Business Results (Hamel Husain)",
+  "url": "https://hamel.dev/blog/posts/llm-judge/",
+  "reason": "Old list §4: product eval judges, awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Who Validates the Validators? (EvalGen)",
+  "url": "https://arxiv.org/abs/2404.12272",
+  "reason": "Old list §4: eval tooling, awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLM Evals FAQ (Husain, Shankar)",
+  "url": "https://hamel.dev/blog/posts/evals-faq/",
+  "reason": "Old list §4: awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLM-as-a-Judge: Rethinking Model-Based Evaluations (Han-Chung Lee)",
+  "url": "https://leehanchung.github.io/blogs/2024/08/11/llm-as-a-judge/",
+  "reason": "Old list §4: awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "url": "https://arxiv.org/abs/2306.05685",
+  "reason": "Old list §4: eval canon; the RLHF book chapter covers its judge prompt for RM purposes.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLMs Instead of Human Judges? A Large-Scale Study",
+  "url": "https://arxiv.org/abs/2406.18403",
+  "reason": "Old list §4: awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "AlignEval; Product Evals in Three Simple Steps (Eugene Yan)",
+  "url": "https://eugeneyan.com/writing/aligneval/",
+  "reason": "Old list §4: awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Statistics for AI/ML, Part 3: Cohen's Kappa",
+  "url": "https://leehanchung.github.io/blogs/2025/03/03/cohen-kappa/",
+  "reason": "Old list §4: awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Data Flywheels for LLM Applications; SPADE; DocETL (Shreya Shankar)",
+  "url": "https://www.sh-reya.com/blog/ai-engineering-flywheel/",
+  "reason": "Old list §4: LLM pipeline evals, unrelated to RL rewards.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+  "url": "https://arxiv.org/abs/2404.13076",
+  "reason": "Old list §4: judge bias study, awesome-evals; relevant to RL only indirectly.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "G-Eval",
+  "url": "https://arxiv.org/abs/2303.16634",
+  "reason": "Old list §4: NLG eval method, awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "A Survey on LLM-as-a-Judge",
+  "url": "https://arxiv.org/abs/2411.15594",
+  "reason": "Old list §4: survey, eval-side.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agent-as-a-Judge",
+  "url": "https://arxiv.org/abs/2410.10934",
+  "reason": "Old list §4: agent evaluation, awesome-evals §9.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Databricks: From Pilot to Production with Custom Judges",
+  "url": "https://www.databricks.com/blog/pilot-production-custom-judges",
+  "reason": "Old list §4: enterprise eval judges, vendor.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Justice or Prejudice? (CALM)",
+  "url": "https://arxiv.org/abs/2410.02736",
+  "reason": "Old list §4: judge bias, eval-side; One Token to Fool covers the RL-relevant judge failure.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Coval voice agent evaluation guide; Judgment Labs Agent Judge",
+  "url": "https://www.coval.ai/blog/voice-ai-agent-evaluation-guide",
+  "reason": "Old list §4: vendor eval guides.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Counsel; LongJudgeBench; From Confident Closing to Silent Failure",
+  "url": "https://arxiv.org/abs/2606.21627",
+  "reason": "Old list §4: judge meta-evaluation for evals, awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Concrete Problems in AI Safety",
+  "url": "https://arxiv.org/abs/1606.06565",
+  "reason": "Names 'avoiding reward hacking' as a problem but has no measurements; Weng and the DeepMind spec-gaming post cover its framing for practitioners.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Categorizing Variants of Goodhart's Law",
+  "url": "https://arxiv.org/abs/1803.04585",
+  "reason": "Conceptual taxonomy; summarised in Weng and mapped onto measured effects in Gao et al. §4.2.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Catastrophic Goodhart: regularizing RLHF with KL divergence does not mitigate heavy-tailed reward misspecification",
+  "url": "https://arxiv.org/abs/2407.14503",
+  "reason": "Mostly theory, and its own measurement finds current RM errors light-tailed, so the practical warning is conditional; Gao et al. §3.6 is the measured KL result. 37 citations.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ODIN: Disentangled Reward Mitigates Hacking in RLHF",
+  "url": "https://arxiv.org/abs/2402.07319",
+  "reason": "A specific RM-architecture fix for length; the diagnosis is Singhal et al., and RM design belongs to section 6.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reward Shaping to Mitigate Reward Hacking in RLHF (PAR)",
+  "url": "https://arxiv.org/abs/2502.18770",
+  "reason": "Reward-shaping recipe tested on small models; section 6 or 2 material if anywhere.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Inoculation Prompting: Instructing LLMs to misbehave at train-time improves test-time alignment",
+  "url": "https://arxiv.org/abs/2510.05024",
+  "reason": "SFT-only evidence; the RL evidence for inoculation prompting is MacDiarmid et al., which is listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Inoculation Prompting: Eliciting traits from LLMs during training can suppress them at test-time",
+  "url": "https://arxiv.org/abs/2510.04340",
+  "reason": "SFT-only and not specific to reward hacking; mechanism paper for the technique MacDiarmid et al. test in RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Feedback Loops With Language Models Drive In-Context Reward Hacking",
+  "url": "https://arxiv.org/abs/2402.06627",
+  "reason": "Test-time optimisation without training; covered in Weng's survey.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Auditing language models for hidden objectives",
+  "url": "https://arxiv.org/abs/2503.10965",
+  "reason": "Alignment-auditing methodology built on an RM-sycophancy model organism; useful for safety teams, not for running RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Demonstrating specification gaming in reasoning models (Palisade chess)",
+  "url": "https://arxiv.org/abs/2502.13295",
+  "reason": "One vivid demo; METR's report and ImpossibleBench measure the same propensity with rates across many tasks.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "EvilGenie: A Reward Hacking Benchmark",
+  "url": "https://arxiv.org/abs/2511.21654",
+  "reason": "Overlaps ImpossibleBench (LiveCodeBench-based hackable environment); fewer citations and a narrower design.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reward hacking is swamping model intelligence gains (Cursor)",
+  "url": "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+  "reason": "Eval-time leakage on SWE-bench Pro and Multilingual; already in awesome-evals, and the Verification Horizon covers the same channels (upstream PRs, git history) during training.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Detecting misbehavior in frontier reasoning models (OpenAI blog)",
+  "url": "https://openai.com/index/chain-of-thought-monitoring/",
+  "reason": "Summary of Baker et al.; the paper is listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+  "url": "https://arxiv.org/abs/2507.11473",
+  "reason": "Multi-lab position paper with no new measurements; Baker et al. and Chen et al. hold the evidence.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Monitoring Monitorability",
+  "url": "https://arxiv.org/abs/2512.18311",
+  "reason": "An evaluation suite for CoT monitorability; overlaps Baker et al. and is closer to safety evaluation than RL practice.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Can Reasoning Models Obfuscate Reasoning? Stress-Testing Chain-of-Thought Monitorability",
+  "url": "https://arxiv.org/abs/2510.19851",
+  "reason": "Prompt-pressure stress tests, not training; Baker et al. covers obfuscation under RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "One Token to Fool LLM-as-a-Judge",
+  "url": "https://arxiv.org/abs/2507.08794",
+  "reason": "Judge robustness and a hardened RM; section 6.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",
+  "url": "https://arxiv.org/abs/2604.13602",
+  "reason": "2026 survey proposing a 'Proxy Compression Hypothesis' with no new measurements; Weng is the better entry point.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How RLHF Amplifies Sycophancy",
+  "url": "https://arxiv.org/abs/2602.01002",
+  "reason": "Formal analysis with computational experiments; Sharma et al. hold the measured evidence on real preference data.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Sycophancy in GPT-4o: what happened and what we're doing about it",
+  "url": "https://openai.com/index/sycophancy-in-gpt-4o/",
+  "reason": "Superseded by OpenAI's longer May 2 postmortem, which names the reward signal.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Claude 3.7 Sonnet System Card, §6 Excessive Focus on Passing Tests",
+  "url": "https://www.anthropic.com/claude-3-7-sonnet-system-card",
+  "reason": "Quotable admission that special-casing 'emerged as a result of \"reward hacking\" during reinforcement learning training', but the Claude 4 card recounts it and adds measured rates and mitigations, so the Claude 4 card is listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Natural emergent misalignment blog post (Anthropic)",
+  "url": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+  "reason": "Authors' summary of the listed paper; linked from the deep note.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Confronting Reward Model Overoptimization with Constrained RLHF",
+  "url": "https://arxiv.org/abs/2310.04373",
+  "reason": "Constrained-RLHF mitigation with modest uptake; ensembles (Coste, Eisenstein) cover the measured mitigation story.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "An FAQ on Reinforcement Learning Environments (Epoch AI)",
+  "url": "https://epoch.ai/gradient-updates/state-of-rl-envs",
+  "reason": "Interview survey; belongs in section 5.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Life Cycle of an RL Environment (Kanav Garg talk, conference summary)",
+  "url": "https://muratbuffalo.blogspot.com/2026/06/acm-cais-conference-on-ai-and-agentic.html",
+  "reason": "Secondary summary of a talk; no primary recording or slides to verify against.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "MONA: Myopic Optimization with Non-myopic Approval Can Mitigate Multi-step Reward Hacking",
+  "url": "https://arxiv.org/abs/2501.13011",
+  "reason": "Interesting mitigation, but shown only in 2-step LLM settings and gridworlds; 32 citations and no evidence of use in LLM RL training yet. Revisit if it is adopted.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "torchforge",
+  "url": "https://github.com/meta-pytorch/torchforge",
+  "reason": "README opens 'Development paused: Development in Forge has paused. LLM training at PyTorch is being consolidated in torchtitan'; 2 commits in the six months to 2026-12-09.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "PipelineRL (repo)",
+  "url": "https://github.com/ServiceNow/PipelineRL",
+  "reason": "Main branch last commit 2026-06-19 (1 commit in six months; side branches pushed 2026-11-18). The paper is listed in 8b and the repo is linked from it as a dated note.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "TitanRL (torchtitan/rl)",
+  "url": "https://github.com/pytorch/torchtitan",
+  "reason": "torchforge's successor inside torchtitan is self-described as under active development with changing APIs; too early, no outside users found.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "open-instruct (as an RL trainer)",
+  "url": "https://github.com/allenai/open-instruct",
+  "reason": "Its RL trainer (grpo_fast.py) has seen only small changes since 2026-05-26, and Ai2's December 2026 commits pin Miles for RL; the Olmo 3 recipe belongs in section 3. Ai2's Miles fork is mentioned in the Miles entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "ROLL (as a separate trainer entry)",
+  "url": "https://github.com/alibaba/ROLL",
+  "reason": "Few commits in the last six months and no outside users found; linked instead from the RollArt (OSDI '26) entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Molt (NVIDIA-NeMo/labs-molt)",
+  "url": "https://github.com/NVIDIA-NeMo/labs-molt",
+  "reason": "Active (393 commits in six months, v0.2.5 on 2026-12-07) but new, with no outside users found; mentioned in the OpenRLHF entry, whose README now recommends it. Revisit in 2027.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "vime (vllm-project/vime)",
+  "url": "https://github.com/vllm-project/vime",
+  "reason": "slime derivative on vLLM; no outside users or third-party write-ups found, last release v0.3.2 (2026-09-07), main branch mostly slime mirror syncs.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Tunix",
+  "url": "https://github.com/google/tunix",
+  "reason": "Active JAX/TPU post-training library (1,328 commits in six months) but no RL use outside Google found; revisit if a released model names it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "EasyR1",
+  "url": "https://github.com/hiyouga/EasyR1",
+  "reason": "8 commits in six months; last release v0.3.2 on 2025-09-18.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Trinity-RFT",
+  "url": "https://github.com/agentscope-ai/Trinity-RFT",
+  "reason": "Last commit 2026-10-08, 32 commits in six months, no outside users found.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LlamaFactory",
+  "url": "https://github.com/hiyouga/LlamaFactory",
+  "reason": "Very popular, but SFT-centred; its RL path adds nothing the listed trainers do not cover.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenAI reinforcement fine-tuning",
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "reason": "The RFT guide is gone from OpenAI's docs index, and self-serve fine-tuning stops accepting new jobs on 2026-12-15 (new orgs blocked since 2026-05-07). Noted in the 8d intro instead of as an entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Fireworks managed RFT docs page",
+  "url": "https://docs.fireworks.ai/fine-tuning/reinforcement-fine-tuning-models",
+  "reason": "Fireworks' RL fine-tuning is covered by the Training API entry in 8d.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "W&B Training: Serverless RL",
+  "url": "https://github.com/OpenPipe/ART",
+  "reason": "Covered inside the ART entry (same client code); no separate primary write-up with results found.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Laminar: A Scalable Asynchronous RL Post-Training Framework",
+  "url": "https://arxiv.org/abs/2510.12633",
+  "reason": "Solid ByteDance systems paper (58 OpenAlex citations) but no adoption evidence outside ByteDance; StreamRL and RollArt already carry the disaggregation argument. Kept to hold 8b at ten.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "History Rhymes: Accelerating LLM Reinforcement Learning with RhymeRL",
+  "url": "https://arxiv.org/abs/2508.18588",
+  "reason": "Rollout-acceleration idea with modest traction (68 citations); APRIL covers the long-tail problem with framework adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RollPacker: Mitigating Long-Tail Rollouts for Fast, Synchronous RL Post-Training",
+  "url": "https://arxiv.org/abs/2509.21009",
+  "reason": "Synchronous-side long-tail fix; less adoption than APRIL and RollArt from the same group.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Part II: ROLL Flash -- Accelerating RLVR and Agentic Training with Asynchrony",
+  "url": "https://arxiv.org/abs/2510.11345",
+  "reason": "Superseded within the same group's work by RollArt.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "INTELLECT-2: A Reasoning Model Trained Through Globally Decentralized Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2505.07291",
+  "reason": "A model report; the trainer it introduced is listed as prime-rl. Candidate for section 3 or 9 (decentralized async RL).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agent Lightning: Train ANY AI Agents with Reinforcement Learning (v0 paper)",
+  "url": "https://arxiv.org/abs/2508.03680",
+  "reason": "Superseded by the v1.0 report linked in the Agent Lightning entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Miles v0.1: Production-Level Post-Training (as a separate entry)",
+  "url": "https://arxiv.org/abs/2609.08368",
+  "reason": "Linked inside the Miles entry; 10 citations so far.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "HybridFlow and OpenRLHF papers (as separate entries)",
+  "url": "https://arxiv.org/abs/2409.19256",
+  "reason": "Linked inside the verl and OpenRLHF entries to keep one item per project.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "DeepSpeed-Chat",
+  "url": "https://arxiv.org/abs/2308.01320",
+  "reason": "Historical baseline; superseded by every trainer listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "NeMo-Aligner",
+  "url": "https://arxiv.org/abs/2405.01481",
+  "reason": "Superseded by NeMo RL.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Training frontier knowledge work agents: A 397B RL training guide with SkyRL (Mercor)",
+  "url": "https://www.mercor.com/blog/training-frontier-knowledge-work-agents-a-397b-rl-training-guide-with-skyrl/",
+  "reason": "Cloudflare returns 403 to every fetch, so quotes could not be checked; the fact is restated from the SkyRL README, which links it.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RL Systems: Mind the Gap (SemiAnalysis)",
+  "url": "https://newsletter.semianalysis.com/p/rl-systems-mind-the-gap-matching",
+  "reason": "Paywalled and bot-walled; could not verify quotes.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "vexact (verl zero-mismatch HF rollout)",
+  "url": "https://github.com/verl-project/vexact",
+  "reason": "Too new, no adoption evidence; the vLLM/TorchTitan and SGLang posts cover bitwise rollouts.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "slime 'Agent-Oriented Design' Notion post",
+  "url": "https://www.notion.so/Agent-Oriented-Design-An-Asynchronous-and-Decoupled-Framework-for-Agentic-RL-2278e692d081802cbdd5d37cef76a547",
+  "reason": "Overlaps the slime LMSYS design post linked from the slime entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning",
+  "url": "https://arxiv.org/abs/2607.07508",
+  "reason": "Verified and drafted for 8b, but section 4 already lists it as an entry; kept here only as a one-line mention in the AReaL paper entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Stabilizing Reinforcement Learning with LLMs: Formulation and Practices",
+  "url": "https://arxiv.org/abs/2512.01374",
+  "reason": "Verified and drafted for 8c, but section 2 already lists it; kept here as a one-line mention in the R3 entry.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling laws for single-agent reinforcement learning (Hilton, Tang, Schulman 2023)",
+  "url": "https://arxiv.org/abs/2301.13442",
+  "reason": "Pre-LLM (Procgen, MNIST toy); current LLM practice does not build on its intrinsic-performance metric. Good background, but ScaleRL and IsoCompute replace it for this reader.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "An Empirical Study of Reinforcement Learning Scaling Laws",
+  "url": "https://arxiv.org/abs/2610.33420",
+  "reason": "Google DeepMind, Oct 2026, but on Starpilot and Craftax actor-critic, not LLMs; 0 citations.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments",
+  "url": "https://arxiv.org/abs/2607.05155",
+  "reason": "Its log-sigmoid law is over agent interaction time during deployment (in-context learning over 12-hour tasks), not RL training compute. Better placed with evals or continual learning.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How Data Scales in Agentic Reinforcement Learning: Laws and Synthesis Strategies",
+  "url": "https://arxiv.org/abs/2610.23946",
+  "reason": "Exactly the tasks/environments/trajectories question (finds environment > task > trajectory exponents) but Oct 2026, 0 citations, group without a prior track record in this area. Revisit in 3-6 months.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How RL Reshapes LLM Reasoning: Transferability, Coverage, and Scaling Laws",
+  "url": "https://arxiv.org/abs/2610.04158",
+  "reason": "Oct 2026, 1 citation; mostly theory for log-sigmoid and log-linear RL scaling. Too new.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How Far Can Unsupervised RLVR Scale LLM Training?",
+  "url": "https://arxiv.org/abs/2603.08660",
+  "reason": "ICLR 2026, 40 citations, solid; about the limits of label-free intrinsic rewards (rise-then-fall), which belongs in section 6 or 7, not compute scaling.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reuse your FLOPs: Scaling RL on Hard Problems by Conditioning on Very Off-Policy Prefixes",
+  "url": "https://arxiv.org/abs/2601.18795",
+  "reason": "A training method (PrefixRL) for hard problems; section 2 or 3.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Agent RL Scaling Law: Agent RL with Spontaneous Code Execution for Mathematical Problem Solving",
+  "url": "https://arxiv.org/abs/2505.07773",
+  "reason": "Its 'scaling law' is a correlation between training steps and code-call frequency, not a compute law; tool-use RL (section 4b).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Batched Contextual Reinforcement: A Task-Scaling Law for Efficient Reasoning",
+  "url": "https://arxiv.org/abs/2604.02322",
+  "reason": "3 citations; narrow efficiency method.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Compute-Optimal Scaling for Value-Based Deep RL",
+  "url": "https://arxiv.org/abs/2508.14881",
+  "reason": "Classic deep RL (not LLMs).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Why GPT-5 used less training compute than GPT-4.5 (but GPT-6 probably won't)",
+  "url": "https://epoch.ai/gradient-updates/why-gpt5-used-less-training-compute-than-gpt45-but-gpt6-probably-wont",
+  "reason": "Speculative reading of OpenAI's choices from public hints; overlaps 'How far can reasoning models scale?' (section 1).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Final training runs account for a minority of R&D compute spending",
+  "url": "https://epoch.ai/gradient-updates/r-and-d-vs-training-compute",
+  "reason": "R&D versus final-run accounting from MiniMax and Z.ai filings; RL appears only as an MFU assumption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "9 Years to AGI? OpenAI's Dan Roberts Reasons About Emulating Einstein (AI Ascent 2025)",
+  "url": "https://www.youtube.com/watch?v=_rjD_2zn2JU",
+  "reason": "States OpenAI's direction ('we just want to crush it with a giant reinforcement learning cherry', [06:09]) but Roberts calls the compute chart 'all a cartoon' with no numbers. Talks section could use it; transcript at build/transcripts/_rjD_2zn2JU.txt.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling LLM Reinforcement Learning with Prolonged Training Using ProRL v2 (NVIDIA blog)",
+  "url": "https://developer.nvidia.com/blog/scaling-llm-reinforcement-learning-with-prolonged-training-using-prorl-v2/",
+  "reason": "Folded into the ProRL entry as an inline link.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How far can reasoning models scale? (Epoch) · How Well Does RL Scale? (Ord) · How persistent is the inference cost burden? (Epoch)",
+  "url": "https://www.tobyord.com/writing/how-well-does-rl-scale",
+  "reason": "All three were in my leads and verified (quotes checked), but section 1 already lists them in 1c with Ord in its Must-reads, and section 1 points to section 9 for measured papers. To keep one item per section, 9 links to 1c in its intro. If the editor prefers them in 9, the verified entries are: Epoch 'How far' (quote: 'will reach the frontier of total training compute before long, perhaps within a year'), Ord (quote: 'a 10,000x scaling of RL is required to get the same performance boost as a 100x scaling of inference'), Epoch reply (quote: 'the RL scaling data we have is still thin, so I would treat the 10,000x figure with a grain of salt.').",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Proxy Objectives in RLHF (John Schulman, ICML 2023 keynote)",
+  "url": "https://www.youtube.com/watch?v=e2Dp90pi6Fg",
+  "reason": "Unofficial third-party re-upload of a conference keynote; reward-model overoptimization is better read in the Gao et al. paper (section 7).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "John Schulman on dead ends, scaling RL, and building research institutions",
+  "url": "https://www.youtube.com/watch?v=29BYxvvF1iM",
+  "reason": "Interview/conversation format; handed to the podcasts part (11b).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "RL Environments at Scale (Will Brown, AI Engineer 2025)",
+  "url": "https://www.youtube.com/watch?v=_IzZWeuTx7I",
+  "reason": "Superseded by his 2026 'Modern Post-Training: A Deep Dive', which covers the same environment ideas in far more depth; already listed in awesome-evals.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Training Agentic Reasoners (Will Brown, AI Engineer 2025)",
+  "url": "https://www.youtube.com/watch?v=PbHm2qKnu10",
+  "reason": "Overlaps the two Will Brown entries kept; capped at two per speaker.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning without Verifiable Rewards (Will Brown, AI Engineer 2026)",
+  "url": "https://www.youtube.com/watch?v=AQv3qRCG6Gw",
+  "reason": "Overlaps the two Will Brown entries kept; candidate for section 6 if that section wants a talk.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Your Company Should Train Its Own AI Models (Will Brown)",
+  "url": "https://www.youtube.com/watch?v=5SRjPT2Eo7A",
+  "reason": "Business case, little RL substance beyond the kept talks.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Aligning Open Language Models (Nathan Lambert, Stanford CS25 V4)",
+  "url": "https://www.youtube.com/watch?v=AdLgPmcrXwQ",
+  "reason": "2024 state of open alignment before RLVR; superseded by his RLVR talk and 2026 course lecture.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "A Taxonomy for Next-gen Reasoning (Nathan Lambert, AI Engineer 2025)",
+  "url": "https://www.youtube.com/watch?v=jQcsVk0KWiQ",
+  "reason": "Speculative planning taxonomy (skills, calibration, strategy, abstraction) with no data; the RLVR talk carries his evidence.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How language model post-training is done today (Interconnects AI)",
+  "url": "https://www.youtube.com/watch?v=6yIMb0K-aS4",
+  "reason": "Re-record of a NeurIPS 2024 tutorial; superseded by the 2026 post-training course.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Post-Training course lectures 1-2 (Nathan Lambert)",
+  "url": "https://www.youtube.com/watch?v=o6l6tJQgUg4",
+  "reason": "The course as a whole belongs in Courses & books; lecture 4 kept here as the RL-specific one.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "AI Won't Plateau if We Give It Time To Think (Noam Brown, TED)",
+  "url": "https://www.youtube.com/watch?v=MG9oqntiJKg",
+  "reason": "12-minute popular version of the Parables talk.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling Test Time Compute to Multi-Agent Civilizations (Noam Brown, Latent Space)",
+  "url": "https://www.youtube.com/watch?v=ddd4xjuJTyg",
+  "reason": "Podcast; handed to 11b.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Stanford CS336 Spring 2025 Lectures 16-17: Alignment - RL 1 and 2",
+  "url": "https://www.youtube.com/watch?v=JdGFdViaOJk",
+  "reason": "Superseded by the Spring 2026 RLVR lecture; still fine if a reader wants a second pass.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Stanford CS336 Spring 2026 Lecture 15: Mid/Post-Training",
+  "url": "https://www.youtube.com/watch?v=2oH6PWPrYFo",
+  "reason": "SFT and RLHF lecture; lecture 16 is the RL one.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "CS 285 Lecture 21: RL with Sequence Models & Language Models (2023)",
+  "url": "https://www.youtube.com/watch?v=egJgDbe5oaM",
+  "reason": "Superseded by the Spring 2026 lecture 14.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Stanford CME295 Lecture 6: LLM Reasoning (Autumn 2025)",
+  "url": "https://www.youtube.com/watch?v=k5Fh-UgTuCo",
+  "reason": "Clear and popular, but covers the same R1/GRPO ground as CS336 lecture 16 at less depth; its unbiased pass@k derivation is the main extra.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Open Training Recipes: LLM Reasoning (Hanna Hajishirzi, Berkeley Adv. LLM Agents Sp25)",
+  "url": "https://www.youtube.com/watch?v=cMiu3A7YBks",
+  "reason": "Tülu 3 RLVR recipe overlaps Lambert's RLVR talk.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLM Reasoning (Denny Zhou, Berkeley LLM Agents MOOC F24)",
+  "url": "https://www.youtube.com/watch?v=QL-FS_Zcmyo",
+  "reason": "Earlier version of the CS25 V5 talk kept.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Second Half (Shunyu Yao, Q-FARM Stanford keynote 2025)",
+  "url": "https://www.youtube.com/watch?v=NzcHWqJWE4M",
+  "reason": "Talk version of the essay that section 1 should carry; captions could not be fetched during the build (YouTube rate-limited this IP), so its content was not verified.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "LLM Agents: History & Overview (Shunyu Yao, Berkeley MOOC F24)",
+  "url": "https://www.youtube.com/watch?v=RM6ZArd2nVc",
+  "reason": "Agent history with little RL training content.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Multi-agent RL for LLMs (Natasha Jaques)",
+  "url": "https://www.youtube.com/watch?v=brbZ3NgWZpo",
+  "reason": "Narrower than her RL-for-LLMs talk, which is kept.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Meet verl (Ray Summit 2025) and Verl talk (PyTorch Foundation)",
+  "url": "https://www.youtube.com/watch?v=rkuwoKt357c",
+  "reason": "Framework talks with low reach; the framework belongs in section 8 via its repo and paper.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling LLM-RL for the age of agents (Konstantin Dunas, Prime Intellect, Big Techday 26)",
+  "url": "https://www.youtube.com/watch?v=MIdkU5n_RSE",
+  "reason": "Same organization and stack as the Will Brown deep dive, which is more detailed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Art of Scaling Reinforcement Learning Compute for LLMs (Bonnie Li)",
+  "url": "https://www.youtube.com/watch?v=dgtKBQA3Ssw",
+  "reason": "Secondary presentation of the ScaleRL paper; read the paper (section 9).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Art of Scaling Reinforcement Learning for LLMs (Sean Bell, ResolveAI)",
+  "url": "https://www.youtube.com/watch?v=8exKhwg8CWQ",
+  "reason": "Secondary walkthrough; low reach.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Future of Qwen: A Generalist Agent Model (Junyang Lin, AI Engineer 2025)",
+  "url": "https://www.youtube.com/watch?v=b0xlsQ_6wUQ",
+  "reason": "Product roadmap with little RL detail.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning from Human Feedback: From Zero to chatGPT (Hugging Face, 2022)",
+  "url": "https://www.youtube.com/watch?v=2MBJOuVq380",
+  "reason": "A 2022 introduction that newer material in this list supersedes.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Understanding the Structure of Reasoning in Language Models (Soheil Feizi, Simons Institute 2026)",
+  "url": "https://www.youtube.com/watch?v=gAwCSHujtGo",
+  "reason": "Reasoning reliability and inference-time control, not RL training.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Training Agents with Reinforcement Learning (Kyle Corbitt, ODSC)",
+  "url": "https://www.youtube.com/watch?v=hUI08Mc_joo",
+  "reason": "Overlaps his AI Engineer talk, which is kept.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Keynote - Era of experience (David Silver, third-party upload)",
+  "url": "https://www.youtube.com/watch?v=xnKupfJBuZA",
+  "reason": "Shorter re-upload; the Isaac Newton Institute recording is kept.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "NeurIPS 2025 tutorials",
+  "url": "https://neurips.cc/virtual/2025/events/tutorial",
+  "reason": "None of the 14 tutorials is on RL for LLMs (closest: test-time compute on hardware, planning with LMs).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "NeurIPS 2026 and ICML 2026 tutorials",
+  "url": "https://neurips.cc/virtual/2026/events/tutorial",
+  "reason": "No tutorial dedicated to RL for LLMs; NeurIPS 2026 ran 7 December and has no public recordings yet. Recheck 'Distilling Reasoning' (NeurIPS 2026) and 'Adaptive Reasoning in LLMs' (ICML 2026) if recordings appear.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Generative AI Meets Reinforcement Learning (Eysenbach & Zhang, ICML 2025 tutorial)",
+  "url": "https://generative-rl-tutorial.github.io",
+  "reason": "Recording on SlidesLive/ICML site only and about generative models and RL broadly, not LLM post-training.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Why RL Won — Kyle Corbitt, OpenPipe (Latent Space, 2025)",
+  "url": "https://www.latent.space/p/why-rl-won-kyle-corbitt-openpipe",
+  "reason": "Superseded by Corbitt's 2026 Cognitive Revolution episode, which covers GRPO, rubrics and reward hacking in more depth and has a published transcript.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Interviewing Finbarr Timbers on the \"We are So Back\" Era of Reinforcement Learning (Interconnects, 2024)",
+  "url": "https://www.interconnects.ai/p/finbarr-timbers",
+  "reason": "Superseded by the 2026 frontier post-training recipe review with the same guest.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Interviewing Ross Taylor on the state of AI: Chinese open models, scaling reasoning, useful tools, and what comes next (Interconnects, 2025)",
+  "url": "https://www.interconnects.ai/p/interviewing-ross-taylor-on-the-state",
+  "reason": "Broad state-of-AI conversation; its reasoning-RL content is thinner than the Lambert and Timbers episodes already listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Interviewing Eugene Vinitsky on self-play for self-driving and what else people do with RL (Interconnects, 2025)",
+  "url": "https://www.interconnects.ai/p/interviewing-eugene-vinitsky-on-self",
+  "reason": "Good classic-RL/self-play episode but about driving policies, not LLM or agent RL; better suited to a general RL list.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Interview: Ant Group's open model ambitions (Interconnects, 2025)",
+  "url": "https://www.interconnects.ai/p/inside-a-chinese-frontier-lab-inclusion",
+  "reason": "Mostly model strategy and open-model positioning; little concrete RL training detail.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Noam Brown – Agent swarms, alignment, & recursive self-improvement (Dwarkesh, 2026)",
+  "url": "https://www.dwarkesh.com/p/noam-brown",
+  "reason": "Chapters are multi-agent, math progress, alignment and the internal/external model gap; little concrete RL training content.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Dario Amodei — \"We are near the end of the exponential\" (Dwarkesh, 2026)",
+  "url": "https://www.dwarkesh.com/p/dario-amodei-2",
+  "reason": "RL-scaling discussion is high-level and strategic; no method detail a practitioner can use.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Captaining IMO Gold, Deep Think, On-Policy RL, Feeling the AGI in Singapore — Yi Tay (Latent Space, 2026)",
+  "url": "https://www.latent.space/p/captaining-imo-gold-deep-think-on",
+  "reason": "Transcript checked: on-policy RL is discussed only at the level of definitions; the IMO story is anecdotal, with no training detail.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Scaling Test Time Compute to Multi-Agent Civilizations — Noam Brown (Latent Space, 2025)",
+  "url": "https://www.latent.space/p/scaling-test-time-compute-to-multi",
+  "reason": "About test-time compute and multi-agent futures, not RL training; covered better elsewhere.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "[NeurIPS Best Paper] 1000 Layer Networks for Self-Supervised RL (Latent Space, 2026)",
+  "url": "https://www.latent.space/p/neurips-best-paper-1000-layer-networks",
+  "reason": "Non-LLM deep RL; the paper itself belongs in an algorithms section if anywhere.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Inside the Model Factory — Eiso Kant, Poolside AI (Latent Space, 2026)",
+  "url": "https://www.latent.space/p/poolside",
+  "reason": "Mostly experiment infrastructure, company and open-weights strategy; RL content is not concentrated enough to earn a slot.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "How GPT-5 Thinks — OpenAI VP of Research Jerry Tworek (The MAD Podcast, 2025)",
+  "url": "https://www.youtube.com/watch?v=RqWIvvv3SnQ",
+  "reason": "Pitched as a general-audience explainer; no published transcript and YouTube captions were rate-limited, so nothing could be quoted or checked.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Ep 81: Ex-OpenAI Researcher On Why He Left, His Honest AGI Timeline, & The Limits of Scaling RL (Unsupervised Learning, 2026)",
+  "url": "https://pocketcasts.com/podcast/unsupervised-learning-with-jacob-effron/6f3babc0-91a4-013b-f31a-0acc26574db2/ep-81-ex-openai-researcher-on-why-he-left-his-honest-agi-timeline-the-limits-of-scaling-rl/9e227a78-6451-4ee3-996c-9b1ee108c00a",
+  "reason": "Only secondary summaries available; no transcript fetched. Revisit.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "From Prompts to Policies: How RL Builds Better AI Agents with Mahesh Sathiamoorthy (TWIML #731, 2025)",
+  "url": "https://twimlai.com/podcast/twimlai/from-prompts-to-policies-how-rl-builds-better-ai-agents",
+  "reason": "Vendor-centred and thinner on method than the Brown and Corbitt episodes already listed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Fully autonomous robots are much closer than you think – Sergey Levine (Dwarkesh, 2025)",
+  "url": "https://www.dwarkesh.com/p/sergey-levine",
+  "reason": "Robotics RL; out of scope for an LLM/agent RL podcast list.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Dwarkesh essays narrated as episodes (Thoughts on AI progress Dec 2025; The data black hole at the center of AI; 8 Predictions for the Era of Continual Learning)",
+  "url": "https://www.dwarkesh.com/p/thoughts-on-ai-progress-dec-2025-video",
+  "reason": "Narrated essays, not interviews; if included anywhere they belong in section 1 (Why RL now).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Why I'm scared of RL — Owen Cotton-Barratt (EA Forum audio, 2026)",
+  "url": "https://podscan.fm/podcasts/ea-forum-podcast-all-audio-1/episodes/why-im-scared-of-rl-by-owen-cotton-barratt",
+  "reason": "Narrated forum essay; speculative, no training evidence.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenAI o1 team on Training Data (Noam Brown, Ilge Akkaya, Hunter Lightman, 2024)",
+  "url": "https://sequoiacap.com/podcast/training-data-noam-brown/",
+  "reason": "Not reviewed in depth; the o1 origin story is covered first-hand in the Ashvin Nair episode with more RL detail.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Hands-On Modern RL (WalkingLabs)",
+  "url": "https://github.com/walkinglabs/hands-on-modern-rl",
+  "reason": "README says the course was created with AI assistance and has not been fully reviewed.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Fine-Tuning LLMs With GRPO (DeepLearning.AI short course)",
+  "url": "https://www.deeplearning.ai/courses/reinforcement-fine-tuning-llms-grpo",
+  "reason": "Short vendor-partnered course; the Hugging Face LLM course chapter 12 and Unsloth's guide cover the same ground with open code.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "College-Level Reinforcement Learning (Udemy)",
+  "url": "https://www.udemy.com/course/college-level-reinforcement-learning-a-comprehensive-dive/",
+  "reason": "Paid course with no evidence of quality or adoption.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Learn Reinforcement Learning & RLHF: 2026 Roadmap (Medium)",
+  "url": "https://medium.com/@shyamrathore013/reinforcement-learning-and-rlhf-my-2026-learning-roadmap-f669e2ba6584",
+  "reason": "SEO roadmap post; no original material.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Hugging Face smol-course",
+  "url": "https://github.com/huggingface/smol-course",
+  "reason": "Its alignment unit is DPO only; no RL content beyond what the LLM course chapter 12 covers.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Practical RL (Yandex)",
+  "url": "https://github.com/yandexdataschool/Practical_RL",
+  "reason": "Classic-control focus; for LLM readers the HF Deep RL course and CS285 cover the same ground.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "TRL and verl documentation",
+  "url": "https://huggingface.co/docs/trl/index",
+  "reason": "Reference docs rather than teaching material; TRL's GRPO is taught in the HF LLM course chapter 12 (listed). TRL itself is listed under Companies & landscape and belongs in section 8.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Pieter Abbeel, Foundations of Deep RL (lecture series)",
+  "url": "https://www.youtube.com/@PieterAbbeel",
+  "reason": "Overlaps Silver and CS285; better placed in Talks & lectures if at all. Not verified here.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Bertsekas, A Course in Reinforcement Learning",
+  "url": "https://web.mit.edu/dimitrib/www/RLCOURSECOMPLETE.pdf",
+  "reason": "Optimal-control and rollout perspective, off the LLM path; not checked in depth (URL not verified).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Stanford CS329H/CS329X Machine Learning from Human Preferences",
+  "url": "https://web.stanford.edu/class/cs329x/",
+  "reason": "Surfaced late; not checked in depth. Candidate for a later pass (URL not verified).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Who Will Win the RL Environment Market (Wing VC)",
+  "url": "https://www.wing.vc/content/who-will-win-the-rl-environment-market--and-why",
+  "reason": "VC thesis; its market figures are unsourced.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning: Learning by Doing (Sapphire Ventures)",
+  "url": "https://sapphireventures.com/blog/reinforcement-learning-environments-ai-agents/",
+  "reason": "VC thesis; its one number is a secondhand report.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Reinforcement Learning: Rocket Fuel for AI (Felicis)",
+  "url": "https://www.felicis.com/blog/reinforcement-learning",
+  "reason": "VC thesis with no data.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Investing in Deeptune (a16z)",
+  "url": "https://a16z.com/announcement/investing-in-deeptune/",
+  "reason": "Investment announcement, no data.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Why Frontier Labs Outsource RL Environments (Invisible)",
+  "url": "https://invisibletech.ai/blog/why-frontier-labs-outsource-rl-environments-the-domain-coverage-problem",
+  "reason": "Vendor marketing.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Silicon Valley Bets Big on Environments (TechCrunch)",
+  "url": "https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents/",
+  "reason": "Secondary press relaying The Information; the Epoch and SemiAnalysis pieces carry the primary data.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Sacra company profiles (Prime Intellect, Handshake)",
+  "url": "https://sacra.com/c/prime-intellect/",
+  "reason": "Paywalled secondary financial estimates.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "rl-list.com and AlignList 'Top 40 RL environment startups'",
+  "url": "https://www.rl-list.com/",
+  "reason": "SEO directories with rankings of unclear basis; Pavlov's List is the cleaner directory.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Fleet",
+  "url": "https://www.fleetai.com/",
+  "reason": "Site now describes 'AI-powered workflows'; could not confirm a current RL-environment business.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Core Automation",
+  "url": "https://www.coreautomation.ai/",
+  "reason": "Site renders no readable content; nothing to verify.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "OpenAI Reinforcement Fine-Tuning guide",
+  "url": "https://platform.openai.com/docs/guides/reinforcement-fine-tuning",
+  "reason": "Guide URL now redirects to the generic fine-tuning API reference; could not confirm the product is current.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Mercor home page",
+  "url": "https://www.mercor.com/",
+  "reason": "Cloudflare 403 to scripts and WebFetch; Mercor is linked through its APEX paper instead.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Mechanize essays (Cheap RL tasks will waste compute; The upcoming GPT-3 moment for RL)",
+  "url": "https://www.mechanize.work/",
+  "reason": "Essays belong in section 1 (Why RL now); Mechanize is listed here as a company.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Product companies' RL posts (Cursor, Cognition)",
+  "url": "",
+  "reason": "Belong in section 4c (SWE and coding agents).",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "The Life Cycle of an RL Environment (Kanav Garg, summarised by Murat Demirbas)",
+  "url": "",
+  "reason": "A one-paragraph second-hand recap of a talk. The title was ours: the Agent Skills workshop page lists the talk only as 'Invited Talk 4' with no title. The quoted 'shelf life' line is Demirbas's paraphrase, not the speaker's words. It fails 'primary over secondary' and 'shows its work'.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ },
+ {
+  "title": "Are We Misreading the AI Exponential? Julian Schrittwieser on Move 37 & Scaling RL (Anthropic)",
+  "url": "",
+  "reason": "Could not be verified beyond the YouTube chapter list: no published transcript (web search, 2026-12-09), and YouTube captions are rate-limited from this machine (timedtext returns Google's 'Sorry' page). The annotation was written from chapter titles alone, and the RL part is about 13 of 70 minutes. Its AlphaGo-to-LLM angle is covered in depth by the Eric Jang episode. The same builder rejected Tworek's MAD episode for the same reason.",
+  "reason_class": "on_merits",
+  "date": "2026-12-09"
+ }
+]

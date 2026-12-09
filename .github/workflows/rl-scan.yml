@@ -1,0 +1,211 @@
+name: RL Scan (audit + update)
+
+# Daily curator. Claude Code finds new, high-signal work on RL for LLMs and agents, vets it against the
+# selection rubric in CONTRIBUTING.md, re-checks a sample of existing entries, and opens ONE review PR, or none.
+# Runs on a Claude subscription OAuth token (repo secret CLAUDE_CODE_OAUTH_TOKEN). The bot can never push to
+# main or merge; a human reviews every PR.
+
+on:
+  schedule:
+    - cron: "0 14 * * *"   # daily 14:00 UTC
+  workflow_dispatch:
+    inputs:
+      focus:
+        description: "Scope this run to one section or source group (optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+concurrency:
+  group: awesome-rl-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      # Slack notifications stay off (the steps no-op) unless BOTH secrets are set:
+      #   SLACK_BOT_TOKEN  — a Slack bot token (xoxb-…) with chat:write, invited to the channel
+      #   SLACK_CHANNEL_ID — the target channel's ID
+      SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+      SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Notify Slack — scan started
+        id: slack_start
+        if: env.SLACK_BOT_TOKEN != '' && env.SLACK_CHANNEL_ID != ''
+        run: |
+          txt=$(printf ':mag: *Daily RL scan started* — %s\nChecking known authors, lab blogs, arXiv, framework releases and RL podcasts for new high-signal RL work. <%s|View run>' "$(date -u +%F)" "$RUN_URL")
+          resp=$(curl -sS -X POST https://slack.com/api/chat.postMessage \
+            -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
+            -H 'Content-type: application/json; charset=utf-8' \
+            -d "$(jq -n --arg ch "$SLACK_CHANNEL_ID" --arg txt "$txt" '{channel:$ch, text:$txt}')")
+          echo "ts=$(echo "$resp" | jq -r '.ts // empty')" >> "$GITHUB_OUTPUT"
+          echo "started_at=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
+          [ "$(echo "$resp" | jq -r .ok)" = "true" ] || echo "::warning::Slack start post failed: $(echo "$resp" | jq -r '.error // "unknown"')"
+
+      - name: Run the RL scan
+        id: claude
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # The workflow token is enough to push a scan/* branch and open a PR.
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          settings: ".github/claude-scan-settings.json"
+          claude_args: "--model claude-opus-5-5 --effort xhigh --max-turns 250"
+          prompt: |
+            You are the daily curator for **benchflow-ai/awesome-rl**, an opinionated, non-BS library on
+            reinforcement learning for LLMs and agents. Find NEW, genuinely high-signal work, vet it against the
+            rubric, verify it, re-check a sample of what is already listed, and open ONE review PR, or none.
+            You can NEVER push to `main` and NEVER merge; a human reviews every PR.
+            Optional focus for this run: "${{ github.event.inputs.focus }}" (empty = full scan).
+
+            1. Read `README.md`, `CONTRIBUTING.md` (the selection rubric and the entry format), `SCAN.md`,
+               `.scanner/seeds.json` (sources to watch), `.scanner/state.json` (cursors) and
+               `.scanner/rejected.json` (already rejected; do not re-propose an `on_merits` rejection).
+               Build the dedup set from every URL and title in README.md. Dedup by URL and by close title
+               (arXiv abs vs pdf vs html, a blog post about a listed paper, a model card for a listed report).
+
+            2. DISCOVER. Spawn one Task subagent per source group in parallel, and make each actually fetch its
+               sources (feeds first, then indexes, then WebSearch recency queries for JS-only sites):
+               - authors and newsletters in seeds.json (Nathan Lambert, Lilian Weng, Cameron Wolfe, Epoch AI,
+                 Toby Ord, Dwarkesh Patel, Beren Millidge, Han-Chung Lee, Sebastian Raschka, and the rest);
+               - lab and company blogs (DeepSeek, Qwen, Moonshot, MiniMax, Z.ai, Ai2, NVIDIA, Thinking Machines,
+                 Prime Intellect, Hugging Face, OpenAI, Anthropic, Google DeepMind, Meta, Cursor, Cognition);
+               - arXiv: recent cs.LG / cs.CL / cs.AI papers on RL for LLMs and agents (RLVR, GRPO and successors,
+                 agentic RL, reward models and verifiers, reward hacking, RL environments, RL infrastructure,
+                 RL scaling, RL for science), plus Hugging Face daily papers; prefer work with early traction
+                 (citations, adoption in verl/TRL/slime/SkyRL/prime-rl, a released model or code);
+               - framework releases via `gh api` (the trainers in §8, the environment hubs in §5);
+               - podcasts and talks (Dwarkesh, Latent Space, Interconnects, TWIML, conference talks).
+               Concluding "nothing new" without fetching the sources is a FAILED run.
+
+            3. VET against the rubric in CONTRIBUTING.md: shows its work, primary over secondary, earns its place
+               with a one-line why, verified, alive, canon or frontier with traction. When in doubt, leave it out.
+               Give EACH surviving candidate its own Task subagent that judges it (keep/cut) and picks its
+               section. A typical day is 0-3 additions; zero is fine only after the search was done.
+
+            4. VERIFY every survivor against the live page: every quote verbatim, every number quotable from one
+               source sentence, the arXiv title matching (arXiv API), GitHub repos not archived. Drop anything you
+               cannot verify. Partners (Harbor, Terminal-Bench, OpenEnv, Hugging Face, Fireworks) are described
+               positively; BenchFlow's own work is disclosed as ours and makes no comparative claims.
+
+            5. AUDIT. Re-check 20 existing entries chosen at random: the URL still resolves, GitHub repos are not
+               archived, nothing has been retracted or superseded. Fix a moved URL in place; remove a dead or
+               archived entry in the same PR and say why.
+
+            6. ROUTE each kept item into its section in README.md by topic, among that section's entries:
+               §1 why RL now · §2 algorithms · §3 RLVR & reasoning · §4 agentic RL (4a multi-turn, 4b tool use &
+               search, 4c SWE & coding, 4d web & computer use) · §5 environments & gyms · §6 reward models,
+               verifiers, rubrics & judges · §7 reward hacking · §8 infrastructure & frameworks · §9 scaling RL
+               compute · §10 RL for science · Talks, podcasts & lectures · Courses & books · Companies & landscape.
+               Mirror the entry format exactly. Never create a catch-all "scan additions" bucket. Update the
+               counts line at the top if the number of entries changes. Append every rejection to
+               `.scanner/rejected.json` and advance the cursors in `.scanner/state.json`.
+
+            7. If anything changed: create branch `scan/<YYYY-MM-DD>`, commit (plain message, no AI attribution
+               or "Generated with" line), push, and open ONE PR to `main` titled
+               "Scan <date>: N addition(s), M fix(es)", whose body lists each addition and fix, the section it
+               went to, the verbatim quote behind any number, and why it clears the bar. Never push to `main`.
+               If nothing cleared the bar and the audit found nothing, change nothing and report "no new items".
+
+            8. Always end with a SEARCH REPORT: every feed, index and search you fetched (plain URLs, grouped by
+               source group); every candidate you rejected, one line each with the reason; the audited entries;
+               and the counts (sources fetched, candidates considered, added, fixed). A "no new items" answer
+               without this report is a failed run.
+
+      # Tool calls only (name + input), never tool results, so nothing read from the environment ships in
+      # the artifact of this public repo.
+      - name: Build tool-call audit trail
+        id: audit
+        if: always()
+        env:
+          EXEC_FILE: ${{ steps.claude.outputs.execution_file }}
+        run: |
+          src="${EXEC_FILE:-$RUNNER_TEMP/claude-execution-output.json}"
+          if [ ! -f "$src" ]; then
+            echo "::warning::No execution log at $src — nothing to audit."
+            exit 0
+          fi
+          out="$RUNNER_TEMP/claude-tool-calls.json"
+          if ! jq '{ tool_calls: [ .[]
+                       | select(.type == "assistant")
+                       | { uuid,
+                           tool_calls: [ .message.content[]?
+                                         | select(.type == "tool_use")
+                                         | { name, input } ] }
+                       | select(.tool_calls | length > 0) ],
+                     report: ([ .[]
+                                | select(.type == "result")
+                                | { subtype, is_error, num_turns, result: (.result // "") } ] | last) }' \
+                  "$src" > "$out" 2>/dev/null; then
+            echo "::warning::Could not parse $src — SDK message shape may have changed."
+            exit 0
+          fi
+          calls=$(jq '[.tool_calls[].tool_calls[]] | length' "$out" 2>/dev/null || echo 0)
+          fetched=$(jq -r '[ .tool_calls[].tool_calls[]
+                             | select(.name == "WebFetch" or .name == "WebSearch")
+                             | (.input.url // .input.query // empty) ] | unique | length' "$out" 2>/dev/null || echo 0)
+          echo "path=$out" >> "$GITHUB_OUTPUT"
+          echo "summary=${calls} tool calls · ${fetched} distinct fetches/searches" >> "$GITHUB_OUTPUT"
+          echo "Tool calls recorded: $calls (distinct fetches/searches: $fetched)"
+
+      - name: Upload tool-call audit trail
+        if: always() && steps.audit.outputs.path != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-tool-calls-${{ github.run_id }}
+          path: ${{ steps.audit.outputs.path }}
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Notify Slack — scan result
+        if: always() && env.SLACK_BOT_TOKEN != '' && env.SLACK_CHANNEL_ID != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          THREAD_TS: ${{ steps.slack_start.outputs.ts }}
+          RUN_STARTED_AT: ${{ steps.slack_start.outputs.started_at }}
+          JOB_STATUS: ${{ job.status }}
+          TOOL_SUMMARY: ${{ steps.audit.outputs.summary }}
+        run: |
+          pr=''
+          lookup_ok=1
+          if [ -n "${RUN_STARTED_AT:-}" ]; then
+            if raw=$(gh pr list -R "$GITHUB_REPOSITORY" --base main --state open \
+                       --json number,title,url,body,headRefName,createdAt 2>/dev/null); then
+              pr=$(printf '%s' "$raw" | jq -c --arg since "$RUN_STARTED_AT" \
+                     '[.[] | select(.headRefName | startswith("scan/"))
+                           | select(.createdAt >= $since)] | sort_by(.number) | last // empty' 2>/dev/null || true)
+            else
+              lookup_ok=0
+            fi
+          fi
+          if [ "$JOB_STATUS" != "success" ]; then
+            txt=$(printf ':x: Scan run *%s*. <%s|Check the logs>\n_%s_' "$JOB_STATUS" "$RUN_URL" "${TOOL_SUMMARY:-no tool-call audit available}")
+            [ -n "$pr" ] && txt="$txt$(printf '\n:warning: A PR was opened before the failure: %s' "$(echo "$pr" | jq -r .url)")"
+          elif [ "$lookup_ok" -eq 0 ]; then
+            txt=$(printf ':warning: Scan finished, but the PR lookup failed. <%s|Check the run>\n_%s_' "$RUN_URL" "${TOOL_SUMMARY:-no tool-call audit available}")
+          elif [ -n "$pr" ]; then
+            num=$(echo "$pr" | jq -r .number); url=$(echo "$pr" | jq -r .url); title=$(echo "$pr" | jq -r .title)
+            finds=$(echo "$pr" | jq -r '.body' | grep -E '^- \*\*\[' | sed -E 's/^- \*\*\[([^]]*)\].*/• \1/' | head -20 || true)
+            [ -z "$finds" ] && finds='(see the PR for the itemized finds)'
+            txt=$(printf ':sparkles: *%s*\n%s\n\n<%s|Review PR #%s> — _merges only after human review_' "$title" "$finds" "$url" "$num")
+          else
+            txt=$(printf ':white_check_mark: Scan finished — *no new items today*.\n_%s_ · <%s|run log + tool-call artifact>' "${TOOL_SUMMARY:-no tool-call audit available}" "$RUN_URL")
+          fi
+          payload=$(jq -n --arg ch "$SLACK_CHANNEL_ID" --arg txt "$txt" --arg ts "${THREAD_TS:-}" \
+            '{channel:$ch, text:$txt} + (if $ts == "" then {} else {thread_ts:$ts} end)')
+          curl -sS -X POST https://slack.com/api/chat.postMessage \
+            -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
+            -H 'Content-type: application/json; charset=utf-8' \
+            -d "$payload" \
+            | jq -e '.ok == true' >/dev/null || echo "::warning::Slack summary post failed"
